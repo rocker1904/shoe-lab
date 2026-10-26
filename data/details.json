@@ -2329,6 +2329,85 @@
       "whoShouldBuy": "<p>Based on our lab tests and runs, we can recommend the adidas Hyperboost Edge to runners that:</p>\n<ul>\n<li>Want massive cushioning with strong energy return for long runs.</li>\n<li>Worry about outsole durability in super trainers and prefer full-length rubber coverage.</li>\n<li>Love the Ultraboost line and are ready for the next step.</li>\n<li>Prefer one versatile shoe for everything: short runs, long efforts, and even race day.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>The price of the Hyperboost Edge may feel high for many runners, and we think it’s not the best choice if you’re looking for strong value for the money. In our lab tests, we found that the <a href=\"https://runrepeat.com/uk/adidas-adizero-evo-sl\" rel=\"noopener\" target=\"_blank\">adidas Adizero EVO SL</a> offers a similar energetic ride (with some obvious compromises) at a lower MSRP, while the <a href=\"https://runrepeat.com/uk/under-armour-infinite-elite-2\" rel=\"noopener\" target=\"_blank\">Under Armour Infinite Elite 2</a> is an interesting off-the-radar alternative.</p>\n\n    \n    \n\n<p>We also do not recommend this shoe for runners who need extra toe space. We found in the lab that its tapered toebox creates a race-snug fit that won’t suit wider feet. Staying a step below in the Boost line with the <a href=\"https://runrepeat.com/uk/adidas-ultraboost-5-x\" rel=\"noopener\" target=\"_blank\">Ultraboost 5X</a> probably makes more sense for a more comfortable fit.</p>\n<p></p>"
     },
+    "adidas-hyperboost-gtx": {
+      "brand": "adidas",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Premium price",
+        "Extremely stiff construction",
+        "Love-or-hate design"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "daily-running",
+            "text": "Daily running"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "forefoot-strike",
+            "text": "Forefoot/Midfoot strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          },
+          {
+            "slug": "wide",
+            "text": "Wide"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Cushioned",
+        "Removable insole"
+      ],
+      "hasPlateSection": false,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41563/adidas-hyperboost-gtx-25770199-720.jpg",
+      "intro": "The adidas Hyperboost GTX is a move that shows how much the brand believes in its new Hyperboost lineup. In our lab tests, we found an impressive combination of waterproof protection, excellent energy return, and high-quality materials. We also appreciated the use of Continental rubber, especially in a shoe designed for winter running. But the extremely stiff build won't suit everyone, and the massive price tag makes this shoe difficult to justify for many runners.",
+      "latestVersion": null,
+      "msrpGbp": 200,
+      "name": "adidas Hyperboost GTX",
+      "pageValues": {
+        "39": "both-sides-full",
+        "40": "none",
+        "41": true,
+        "45": true
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": null,
+      "productId": 41563,
+      "pros": [
+        "Exceptional energy return",
+        "Handles runs of any distance",
+        "Roomier than the regular Hyperboost",
+        "More stable than it looks",
+        "Durable, grippy Continental outsole",
+        "Generous reflective details",
+        "Versatile outsole handles gravel roads",
+        "Impressive foam consistency in cold temps",
+        "Durable heel lining withstands abrasion",
+        "Premium materials from heel to toe",
+        "Premium materials from heel to toe"
+      ],
+      "releasedAt": "2026-09-01",
+      "runrepeatUrl": "https://runrepeat.com/uk/adidas-hyperboost-gtx",
+      "score": 84,
+      "scrapedAt": "2026-10-26T12:32:56.137Z",
+      "whoShouldBuy": "<p>After testing the adidas Hyperboost GTX, we concluded that it's an excellent choice for:</p>\n<ul>\n<li>Runners seeking a rare combination of GORE-TEX waterproofing and top-tier energy return.</li>\n<li>Those who want a highly-responsive super trainer for both short and long runs during winter.</li>\n<li>Fans of the <a href=\"https://runrepeat.com/uk/adidas-hyperboost-edge\" rel=\"noopener\" target=\"_blank\">Hyperboost Edge</a> or <a href=\"https://runrepeat.com/uk/adidas-hyperboost-run\" rel=\"noopener\" target=\"_blank\">Hyperboost Run</a> who need a waterproof alternative.</li>\n</ul>\n<p></p>",
+      "whoShouldNotBuy": "<p>For budget-conscious runners, the Hyperboost GTX may be out of reach. However, adidas offers the <a href=\"https://runrepeat.com/uk/adidas-adizero-evo-sl-atr\" rel=\"noopener\" target=\"_blank\">EVO SL ATR</a> for those who only need a winter-ready shoe without GORE-TEX, while the <a href=\"https://runrepeat.com/uk/nike-winflo-11-gtx\" rel=\"noopener\" target=\"_blank\">Nike Winflo 11 GTX</a> is a true low-cost alternative.</p>\n\n    \n    \n\n<p>We also believe that heel strikers who prefer a more stable shoe should go for the <a href=\"https://runrepeat.com/uk/nike-vomero-18-gtx\" rel=\"noopener\" target=\"_blank\">Nike Vomero 18 GTX</a>.</p>\n<p></p>"
+    },
     "adidas-hyperboost-run": {
       "brand": "adidas",
       "categorySlug": "running-shoes",
@@ -27293,6 +27372,87 @@
       "scrapedAt": "2026-07-26T22:00:34.223Z",
       "whoShouldBuy": "<p>Based on our testing, the Nike Quest 6 is a strong choice for:</p>\n<ul>\n<li>Beginners who want an affordable, dependable running shoe for daily use.</li>\n<li>Heel strikers who need solid cushioning without going over the 100-dollar mark.</li>\n<li>Runners looking for a mix of versatility and comfort at a budget-friendly price.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>The steep 12 mm drop may feel higher than expected for some runners, and we consider there are many interesting alternatives, such as the <a href=\"https://runrepeat.com/uk/new-balance-fresh-foam-680-v8\" rel=\"noopener\" target=\"_blank\">New Balance Fresh Foam 680 v8</a> or the <a href=\"https://runrepeat.com/uk/asics-gel-contend-9\" rel=\"noopener\" target=\"_blank\">ASICS Gel Contend 9</a>.</p>\n\n    \n    \n\n<p>We also found that shock absorption remains limited, especially for forefoot strikers. From our perspective, this creates a less forgiving feel during longer runs, and we suggest here a solid alternative: the <a href=\"https://runrepeat.com/uk/new-balance-fresh-foam-x-evoz-v-4\" rel=\"noopener\" target=\"_blank\">New Balance Fresh Foam X Evoz v4</a>.</p>\n<p></p>"
+    },
+    "nike-quest-7": {
+      "brand": "Nike",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Low forefoot shock absorption",
+        "Tapered toebox",
+        "Poor ventilation"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "daily-running",
+            "text": "Daily running"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "heel-strike",
+            "text": "Heel strike"
+          },
+          {
+            "slug": "forefoot-strike",
+            "text": "Forefoot/Midfoot strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Cushioned",
+        "Removable insole",
+        "Rocker"
+      ],
+      "hasPlateSection": false,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41575/nike-quest-7-25811003-720.jpg",
+      "intro": "The Nike Quest 7 takes an unexpected direction in a market dominated by high-stack running shoes. Instead of adding more foam, Nike went lower, and we found that this creates a lighter, more flexible, and ground-connected shoe. We also appreciated the softer foam and improved comfort, especially since the price remains impressively low. However, our lab tests revealed some clear drawbacks, including poor breathability, limited outsole durability, and very little forefoot cushioning.",
+      "latestVersion": null,
+      "msrpGbp": 85,
+      "name": "Nike Quest 7",
+      "pageValues": {
+        "39": "both-sides-semi",
+        "40": "none",
+        "41": true,
+        "45": true
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": {
+        "name": "Nike Quest 6",
+        "slug": "nike-quest-6"
+      },
+      "productId": 41575,
+      "pros": [
+        "Extremely affordable price",
+        "Updated foam feels softer underfoot",
+        "Generously padded tongue",
+        "Flexible midsole allows natural foot movement",
+        "Improved energy return from v6",
+        "Semi-gusseted tongue",
+        "Ideal for beginners and heel strikers",
+        "Looks better than before",
+        "Massive weight loss"
+      ],
+      "releasedAt": null,
+      "runrepeatUrl": "https://runrepeat.com/uk/nike-quest-7",
+      "score": 79,
+      "scrapedAt": "2026-10-26T12:32:57.121Z",
+      "whoShouldBuy": "<p>Based on our lab tests and running experience, we believe the Nike Quest 7 is best suited for:</p>\n<ul>\n<li>Beginners looking for an affordable, no-fuss running shoe to get started.</li>\n<li>Heel strikers seeking a budget-friendly daily trainer with a comfortable ride.</li>\n<li>Runners on a budget under £90 who want a versatile shoe for both running and everyday wear.</li>\n</ul>\n<p></p>",
+      "whoShouldNotBuy": "<p>The Quest 7 delivers very low shock absorption in the forefoot, which could be especially problematic for heavier runners. If you're looking for more cushioning without spending too much, we believe it's worth paying a little extra for the <a href=\"https://runrepeat.com/uk/nike-winflo-12\" rel=\"noopener\" target=\"_blank\">Nike Winflo 12</a> or <a href=\"https://runrepeat.com/uk/asics-gel-pulse-17\" rel=\"noopener\" target=\"_blank\">ASICS Gel Pulse 17</a>.</p>\n\n    \n    \n\n<p>We also think the noticeably tapered toebox could be an issue for runners with wide feet. Instead, the <a href=\"https://runrepeat.com/uk/new-balance-fresh-foam-680-v9\" rel=\"noopener\" target=\"_blank\">New Balance Fresh Foam 680 v9</a> offers a more accommodating fit around the toes while maintaining a familiar design with average width.</p>\n<p></p>"
     },
     "nike-react-infinity-run-flyknit-3": {
       "brand": "Nike",
