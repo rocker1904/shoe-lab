@@ -12,12 +12,12 @@
     "10": "Weight",
     "11": "Price"
   },
-  "scrapedAt": "2026-10-26T12:31:57.628Z",
+  "scrapedAt": "2026-11-02T15:09:35.623Z",
   "seedSlug": "saucony-endorphin-azura",
   "tests": [
     {
       "chartLabel": null,
-      "groupId": "1",
+      "groupId": "9",
       "id": 1,
       "isNew": false,
       "methodStatus": "retired",
@@ -446,7 +446,7 @@
     },
     {
       "chartLabel": null,
-      "groupId": "8",
+      "groupId": "9",
       "id": 37,
       "isNew": false,
       "methodStatus": null,
@@ -462,7 +462,7 @@
     },
     {
       "chartLabel": null,
-      "groupId": "8",
+      "groupId": "9",
       "id": 38,
       "isNew": false,
       "methodStatus": null,
@@ -478,7 +478,7 @@
     },
     {
       "chartLabel": null,
-      "groupId": "8",
+      "groupId": "9",
       "id": 39,
       "isNew": false,
       "methodStatus": null,
@@ -523,7 +523,7 @@
     },
     {
       "chartLabel": null,
-      "groupId": "8",
+      "groupId": "9",
       "id": 40,
       "isNew": false,
       "methodStatus": null,
@@ -556,7 +556,7 @@
     },
     {
       "chartLabel": null,
-      "groupId": "8",
+      "groupId": "9",
       "id": 41,
       "isNew": false,
       "methodStatus": null,
@@ -764,7 +764,7 @@
       "updateId": null
     },
     {
-      "chartLabel": null,
+      "chartLabel": "Forefoot rocker",
       "groupId": null,
       "id": 58,
       "isNew": false,
@@ -773,7 +773,11 @@
       "options": null,
       "previousId": null,
       "primaryTestId": null,
-      "secondaryTestIds": [],
+      "secondaryTestIds": [
+        84,
+        85,
+        86
+      ],
       "slug": "rocker",
       "type": "float",
       "units": "°",
@@ -957,7 +961,8 @@
       "primaryTestId": null,
       "secondaryTestIds": [
         13,
-        72
+        72,
+        81
       ],
       "slug": "midsole-softness-22",
       "type": "float",
@@ -1122,6 +1127,102 @@
       "slug": "drying-potential",
       "type": "percent",
       "units": "",
+      "updateId": null
+    },
+    {
+      "chartLabel": null,
+      "groupId": null,
+      "id": 81,
+      "isNew": true,
+      "methodStatus": null,
+      "name": "Secondary foam in cold (%)",
+      "options": null,
+      "previousId": null,
+      "primaryTestId": 70,
+      "secondaryTestIds": [],
+      "slug": "secondary-foam-in-cold",
+      "type": "percent",
+      "units": "",
+      "updateId": null
+    },
+    {
+      "chartLabel": null,
+      "groupId": null,
+      "id": 82,
+      "isNew": true,
+      "methodStatus": null,
+      "name": "Heel padding",
+      "options": null,
+      "previousId": null,
+      "primaryTestId": null,
+      "secondaryTestIds": [],
+      "slug": "heel-padding",
+      "type": "float",
+      "units": "mm",
+      "updateId": null
+    },
+    {
+      "chartLabel": null,
+      "groupId": null,
+      "id": 83,
+      "isNew": true,
+      "methodStatus": null,
+      "name": "Midsole width - midfoot",
+      "options": null,
+      "previousId": null,
+      "primaryTestId": null,
+      "secondaryTestIds": [],
+      "slug": "midsole-width-midfoot",
+      "type": "float",
+      "units": "mm",
+      "updateId": null
+    },
+    {
+      "chartLabel": "Heel rocker",
+      "groupId": null,
+      "id": 84,
+      "isNew": true,
+      "methodStatus": null,
+      "name": "Rocker heel",
+      "options": null,
+      "previousId": null,
+      "primaryTestId": 58,
+      "secondaryTestIds": [],
+      "slug": "rocker-heel",
+      "type": "float",
+      "units": "°",
+      "updateId": null
+    },
+    {
+      "chartLabel": "Rocker %",
+      "groupId": null,
+      "id": 85,
+      "isNew": true,
+      "methodStatus": null,
+      "name": "Rocker %",
+      "options": null,
+      "previousId": null,
+      "primaryTestId": 58,
+      "secondaryTestIds": [],
+      "slug": "rocker-percent",
+      "type": "percent",
+      "units": "",
+      "updateId": null
+    },
+    {
+      "chartLabel": "Rocker height",
+      "groupId": null,
+      "id": 86,
+      "isNew": true,
+      "methodStatus": null,
+      "name": "Rocker height",
+      "options": null,
+      "previousId": null,
+      "primaryTestId": 58,
+      "secondaryTestIds": [],
+      "slug": "rocker-height",
+      "type": "float",
+      "units": "mm",
       "updateId": null
     }
   ]
