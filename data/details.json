@@ -25827,6 +25827,85 @@
       "whoShouldBuy": "<p>In the lab, we've come to understand that—for the first time ever in this model history—the Nike Alphafly 3 is a superb choice for a wide range of runners, such as:</p>\n<ul>\n<li>Devotees of the Alphafly series with minor arch issues in earlier models. Now, those will find the Alphafly 3's redesigned midfoot a dream come true, offering enhanced comfort and stability.</li>\n<li>Marathoners seeking a super shoe that combines groundbreaking stability with out-of-this-world energy return, all in an surprisingly lightweight design.</li>\n<li>Fans of the Alphafly who loved its unique running experience but were let down by the bulkiness of the Alphafly 2. The Alphafly 3 finally strikes a perfect balance, providing a lighter, yet stable ride thanks to its lightness and continuous midsole.</li>\n<li>Runners in search of a racing shoe for 5Ks and beyond. Unlike earlier versions, which fell short in shorter distances compared to the Vaporfly, the updates in this 3rd version make it an excellent choice for both short and mid-distance races.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>The Alphafly 3 marks a significant improvement, addressing many issues found in earlier models. However, the selection of super shoes has vastly increased, providing a range of options that might be more suitable for certain runners, especially those who experienced arch blisters in previous versions of this shoe.</p>\n\n    \n    \n\n<p>For those prioritising outsole durability, we proved in the lab that the <a href=\"https://runrepeat.com/uk/adidas-adizero-adios-pro-3\" rel=\"noopener\" target=\"_blank\">adidas Adizero Adios Pro 3</a> is the best super shoe. A winner of numerous Marathon Majors, it boasts an exceptional Continental outsole known for its unparalleled grip and longevity. And if adidas isn't your preferred brand, the <a href=\"https://runrepeat.com/uk/hoka-rocket-x-2\" rel=\"noopener\" target=\"_blank\">HOKA Rocket X 2</a> serves as an excellent alternative, boasting comparable features.</p>\n<p></p>\n<p>On the flip side, if your priority is minimising weight, the <a href=\"https://runrepeat.com/uk/nike-zoom-x-vaporfly-next-3\" rel=\"noopener\" target=\"_blank\">Vaporfly 3</a> stands out as the pinnacle of lightweight super shoes, weighing in at a feather-like 6.7 oz. And for runners looking for a marathon super shoe without the distinct feel of the Air Pods—or those who predominantly heel strike—the <a href=\"https://runrepeat.com/uk/saucony-endorphin-elite\" rel=\"noopener\" target=\"_blank\">Saucony Endorphin Elite</a> and the <a href=\"https://runrepeat.com/uk/on-cloudboom-echo-3\" rel=\"noopener\" target=\"_blank\">On Cloudboom Echo 3</a> are solid picks.</p>"
     },
+    "nike-alphafly-4": {
+      "brand": "Nike",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Heavier than leading rivals",
+        "Outsole durability concerns",
+        "Less interesting for wide feet than the AF3",
+        "Still makes a lot of noise"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "competition",
+            "text": "Competition"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "forefoot-strike",
+            "text": "Forefoot/Midfoot strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          }
+        ]
+      },
+      "features": [
+        "Cushioned",
+        "Carbon plate",
+        "Rocker"
+      ],
+      "hasPlateSection": true,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41531/nike-alphafly-4-25929108-720.jpg",
+      "intro": "The Nike Alphafly 4 may no longer be Nike's flagship super shoe, but we still think it's a terrific racer. After putting it through our lab tests and runs, we believe it's the best Alphafly yet, with more bounce, less weight, improved traction and the most secure Atomknit fit we've experienced in the series. However, the ride remains noisy, the shoe still feels heavier than key rivals, and our outsole tests revealed disappointing durability. It's a clear step forward, but not the major redesign some runners were expecting after such a long wait.",
+      "latestVersion": null,
+      "msrpGbp": 280,
+      "name": "Nike Alphafly 4",
+      "pageValues": {
+        "39": "sock-like",
+        "40": "finger-loop",
+        "41": false,
+        "45": true
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": {
+        "name": "Nike Alphafly 3",
+        "slug": "nike-alphafly-3"
+      },
+      "productId": 41531,
+      "pros": [
+        "Improved energy return",
+        "Softer ride compared with v3",
+        "Impressively stable for a max-stack super shoe",
+        "Amazing upper delivers impressive lockdown",
+        "The lightest Alphafly to date",
+        "Powerful, redesigned Air Zoom units",
+        "Increased shock absorption",
+        "Top-notch ventilation",
+        "Built to excel at marathons",
+        "Small price drop",
+        "Improved grip on dry and wet surfaces"
+      ],
+      "releasedAt": "2026-09-17",
+      "runrepeatUrl": "https://runrepeat.com/uk/nike-alphafly-4",
+      "score": 94,
+      "scrapedAt": "2026-11-09T15:44:10.660Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
+    },
     "nike-downshifter-12": {
       "brand": "Nike",
       "categorySlug": "running-shoes",
@@ -40644,7 +40723,7 @@
     }
   },
   "testGroups": {
-    "1": "1",
+    "1": "9",
     "2": "2",
     "3": "2",
     "4": "2",
@@ -40665,11 +40744,11 @@
     "27": "6",
     "29": "6",
     "32": "6",
-    "37": "8",
-    "38": "8",
-    "39": "8",
-    "40": "8",
-    "41": "8",
+    "37": "9",
+    "38": "9",
+    "39": "9",
+    "40": "9",
+    "41": "9",
     "42": "7",
     "45": "8",
     "48": "3",
