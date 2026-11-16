@@ -31610,6 +31610,85 @@
       "whoShouldBuy": "<p>The On Cloudsurfer 2 is a solid daily trainer for:</p>\n<ul>\n<li>Casual runners willing to spend a bit more for a unique design and premium-feeling materials.</li>\n<li>Those who value comfort and long-lasting materials over snappy responsiveness in their daily miles.</li>\n<li>Anyone after a stylish, all-purpose shoe that blends weekend runs with everyday wear.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>We think the On Cloudsurfer 2 is too expensive for its performance. Despite its premium look and upgraded materials, it lacks the springy, energetic ride some runners expect in this price range. For a better price-to-performance ratio, we recommend the <a href=\"https://runrepeat.com/uk/asics-novablast-5\" rel=\"noopener\" target=\"_blank\">ASICS Novablast 5</a> or the <a href=\"https://runrepeat.com/uk/adidas-adizero-evo-sl\" rel=\"noopener\" target=\"_blank\">adidas Adizero EVO SL</a>—especially the latter, which impressed us with its Lightstrike Pro midsole.</p>\n\n    \n    \n\n<p>We’re also convinced that runners chasing a cloud-like experience won’t get it here despite the shoe's name. From our evaluation, the <a href=\"https://runrepeat.com/uk/new-balance-fresh-foam-x-more-v5\" rel=\"noopener\" target=\"_blank\">New Balance Fresh Foam X More v5</a> is a better pick for a high-stack option, while the <a href=\"https://runrepeat.com/uk/new-balance-fuelcell-rebel-v4\" rel=\"noopener\" target=\"_blank\">New Balance FuelCell Rebel v4</a> fits the bill for those wanting something closer to the ground.</p>\n<p></p>"
     },
+    "on-cloudsurfer-3": {
+      "brand": "On",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Disappointing performance from new foam",
+        "Heavier than expected",
+        "Needs a grippier outsole",
+        "Firmer than it looks"
+      ],
+      "discontinued": true,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "daily-running",
+            "text": "Daily running"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "heel-strike",
+            "text": "Heel strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Cushioned",
+        "Removable insole",
+        "Rocker"
+      ],
+      "hasPlateSection": false,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41483/on-cloudsurfer-3-25952612-720.jpg",
+      "intro": "The Cloudsurfer 3 doesn't quite deliver the cloud-like ride its name promises, but after years of testing On shoes, we weren't exactly surprised. This update takes the series in a new direction, combining max-stack cushioning with an incredibly comfortable upper and the premium finish we've come to expect from the brand. However, our lab tests revealed disappointing energy return, and the substantial weight gain became obvious whenever we picked up the pace. In our view, it's a solid choice for casual wear and easy runs, but this ambitious redesign ultimately falls short of its potential.",
+      "latestVersion": null,
+      "msrpGbp": 160,
+      "name": "On Cloudsurfer 3",
+      "pageValues": {
+        "39": "none",
+        "40": "none",
+        "41": true,
+        "45": true
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": {
+        "name": "On Cloudsurfer 2",
+        "slug": "on-cloudsurfer-2"
+      },
+      "productId": 41483,
+      "pros": [
+        "Extra cushioning for easy and long runs",
+        "Plush knit upper wraps feet",
+        "Soft heel collar adds extra comfort",
+        "Generous rubber coverage",
+        "Impressive build quality",
+        "Smooth roll from well-designed rocker",
+        "More stable than it looks",
+        "Interesting option for walking + running",
+        "Works well for heel strikers",
+        "Keeps the same price"
+      ],
+      "releasedAt": "2026-10-01",
+      "runrepeatUrl": "https://runrepeat.com/uk/on-cloudsurfer-3",
+      "score": 83,
+      "scrapedAt": "2026-11-16T15:16:01.410Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
+    },
     "on-cloudsurfer-7": {
       "brand": "On",
       "categorySlug": "running-shoes",
@@ -40432,6 +40511,80 @@
       "scrapedAt": "2026-07-26T22:03:07.883Z",
       "whoShouldBuy": "<p>After testing it both on the road and in the lab, we believe the Vibram FiveFingers V-Run is perfect for:</p>\n<ul>\n<li>Barefoot enthusiasts seeking one shoe for running, walking, gym sessions, and everyday activities.</li>\n<li>Vibram FiveFingers fans looking for a dedicated option for road running.</li>\n<li>Runners used to minimalist shoes who want to move closer to a true barefoot feel. This is the next level!</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>The Vibram FiveFingers V-Run places a huge workload on your bones, muscles, and tendons, and we believe that can be overwhelming for many runners. If you'd prefer some cushioning while keeping a foot-shaped fit and zero-drop geometry, we recommend checking out the <a href=\"https://runrepeat.com/uk/altra-escalante-racer-2\" rel=\"noopener\" target=\"_blank\">Altra Escalante Racer 2</a> or the <a href=\"https://runrepeat.com/uk/topo-st-5\" rel=\"noopener\" target=\"_blank\">Topo ST-5</a>.</p>\n\n    \n    \n\n<p>We also understand that the FiveFingers design and fit is not for everyone. The individual toe pockets create a unique experience, but some runners simply prefer a traditional toebox. In that case, the <a href=\"https://runrepeat.com/uk/merrell-vapor-glove-6\" rel=\"noopener\" target=\"_blank\">Merrell Vapour Glove 6</a> delivers a similarly barefoot ride while retaining a more conventional upper design.</p>\n<p></p>"
+    },
+    "walmart-athletic-works-core-jogger-2-0": {
+      "brand": "Walmart Athletic Works",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Weak energy return",
+        "Only for heel strikers",
+        "Outsole rubber wears faster than expected",
+        "Heavy build",
+        "Limited airflow"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "daily-running",
+            "text": "Daily running"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "heel-strike",
+            "text": "Heel strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Removable insole"
+      ],
+      "hasPlateSection": false,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41613/walmart-athletic-works-core-jogger-2-0-25968451-720.jpg",
+      "intro": "The Walmart Athletic Works Core Jogger 2.0 is about as cheap as running shoes get. We liked its reliable grip, stable ride and surprisingly durable knit upper. Unfortunately, the poor energy return, limited forefoot cushioning, and disappointing outsole durability make it a tough sell for frequent runs. Still, we think occasional runners who land on their heels and simply need the cheapest possible option could walk away feeling like they got an incredible deal.",
+      "latestVersion": null,
+      "msrpGbp": 20,
+      "name": "Walmart Athletic Works Core Jogger 2.0",
+      "pageValues": {
+        "39": "none",
+        "40": "finger-loop",
+        "41": true,
+        "45": false
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": null,
+      "productId": 41613,
+      "pros": [
+        "Low price",
+        "Actually... INSANELY low price!",
+        "Strong grip inspires confidence",
+        "Durable upper",
+        "Solid stability",
+        "Generous tongue padding",
+        "Non-marking outsole suits everyday wear",
+        "Wide sizing available",
+        "Looks more expensive than it is"
+      ],
+      "releasedAt": null,
+      "runrepeatUrl": "https://runrepeat.com/uk/walmart-athletic-works-core-jogger-2-0",
+      "score": 71,
+      "scrapedAt": "2026-11-16T15:16:02.444Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
     },
     "xero-shoes-hfs-ii": {
       "brand": "Xero Shoes",
