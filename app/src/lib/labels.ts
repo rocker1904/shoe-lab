@@ -56,6 +56,7 @@ export const SHORT_LABELS: Record<string, string> = {
   'midsole-softness-in-the-forefoot-22': 'Forefoot softness',
   'removable-insole': 'Remv. insole', 'reflective-elements': 'Hi-vis',
   'secondary-foam-softness': '2nd foam softness', 'secondary-foam-softness-22': '2nd foam softness',
+  'secondary-foam-in-cold': '2nd foam cold Δ',
   'shock-absorption-heel': 'Heel shock', 'shock-absorption-forefoot': 'Forefoot shock',
   // Not a catalogue test: "RunRepeat" alone is 56.8px against the 48px bound.
   score: 'RR score',

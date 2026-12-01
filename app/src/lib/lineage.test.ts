@@ -235,6 +235,16 @@ describe('metricEntries', () => {
     expect(colocatedOf(e[0]!).parts.map((p) => p.key)).toEqual(['energy-return-forefoot', 'energy-return-heel']);
     expect(e[0]!.label).toBe('Energy return');
   });
+  it('resolves a declared pair the same whichever half the catalogue calls the primary', () => {
+    const e = metricEntries([
+      labTest({ id: 65, slug: 'energy-return-heel', name: 'Energy return heel', type: 'percent', groupId: '3', chartLabel: 'Energy return', primaryTestId: 66 }),
+      labTest({ id: 66, slug: 'energy-return-forefoot', name: 'Energy return forefoot', type: 'percent', groupId: '3', chartLabel: 'Energy return', secondaryTestIds: [65] }),
+    ]);
+    expect(e).toHaveLength(1);
+    expect(e[0]).toMatchObject({ kind: 'colocated', label: 'Energy return', groupId: '3' });
+    expect(colocatedOf(e[0]!).parts.map((p) => p.key)).toEqual(['energy-return-forefoot', 'energy-return-heel']);
+    expect(colocatedOf(e[0]!).parts.map((p) => p.zone)).toEqual(['forefoot', 'heel']);
+  });
   it('degrades a declared pair with one half absent to a single', () => {
     const e = metricEntries([labTest({ id: 6, slug: 'heel-stack', name: 'Heel stack', units: 'mm' })]);
     expect(e).toEqual([{
@@ -344,11 +354,14 @@ describe('declared zone pairs against the published catalogue', () => {
     for (const pair of ZONE_PAIRS) {
       const forefoot = bySlug.get(pair.forefoot)!;
       const heel = bySlug.get(pair.heel)!;
-      // where upstream links the pair it must link these two and nothing else
-      expect(heel.secondaryTestIds.filter((id) => id !== forefoot.id), `${pair.label} heel`).toEqual([]);
-      expect(forefoot.secondaryTestIds, `${pair.label} forefoot`).toEqual([]);
-      expect([null, heel.id]).toContain(forefoot.primaryTestId);
-      expect(heel.primaryTestId).toBeNull();
+      // Where upstream links the pair it must link these two and nothing else. Which half it calls
+      // the primary is not asserted: upstream has flipped it under an unchanged pair, and the
+      // declaration settles order, label and zone without reading it.
+      for (const [half, other] of [[heel, forefoot], [forefoot, heel]] as const) {
+        expect(half.secondaryTestIds.filter((id) => id !== other.id), `${half.name} links`).toEqual([]);
+        expect([null, other.id], `${half.name} primary`).toContain(half.primaryTestId);
+      }
+      expect(heel.primaryTestId !== null && forefoot.primaryTestId !== null, `${pair.label} has two primaries`).toBe(false);
     }
   });
   it('resolves every declared pair into one entry with both halves, forefoot first', () => {

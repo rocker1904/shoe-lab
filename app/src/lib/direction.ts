@@ -37,9 +37,12 @@ export const DIRECTION: Record<string, Direction> = {
 
   weight: 'lower', price: 'lower', msrpGbp: 'lower', 'outsole-durability': 'lower',
   'difference-in-midsole-softness-in-cold': 'lower', 'difference-in-stiffness-in-cold': 'lower',
+  'secondary-foam-in-cold': 'lower',
   'sweat-on-skin': 'lower', 'sweat-in-shoe': 'lower',
 
   'forefoot-stack': 'neutral', 'heel-stack': 'neutral', drop: 'neutral', rocker: 'neutral',
+  'rocker-heel': 'neutral', 'rocker-percent': 'neutral', 'rocker-height': 'neutral',
+  'heel-padding': 'neutral', 'midsole-width-midfoot': 'neutral',
   'outsole-thickness': 'neutral', 'outsole-hardness': 'neutral', 'lug-depth': 'neutral',
   'midsole-softness': 'neutral', 'midsole-softness-22': 'neutral',
   'midsole-softness-in-cold': 'neutral', 'midsole-softness-in-cold-22': 'neutral',
