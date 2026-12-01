@@ -4984,6 +4984,93 @@
       "whoShouldBuy": "<p>The adidas Ultrarun 5 is a great option for:</p>\n<ul>\n<li>New runners who want a comfort-focused, budget-friendly shoe.</li>\n<li>Ultraboost fans who love the look but prefer a more wallet-friendly alternative—the Ultrarun 5 mirrors the design at a fraction of the cost.</li>\n<li>Heel strikers seeking a cushioned, daily trainer that doesn’t break the bank.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>We believe that the Ultrarun 5 isn’t the right pick for runners seeking a responsive ride. While the design mirrors the <a href=\"https://runrepeat.com/uk/adidas-ultraboost-5\" rel=\"noopener\" target=\"_blank\">Ultraboost 5</a>, we found its foam a bit flat, lacking the rebound of its premium sibling and also falling short of the lively ride in shoes like the <a href=\"https://runrepeat.com/uk/asics-novablast-5\" rel=\"noopener\" target=\"_blank\">ASICS Novablast 5</a>. Both cost more, but if you're after energy return, they're worth the extra investment.</p>\n\n    \n    \n\n<p>Additionally, the heavy build of this shoe holds it back. In our view, there are some feather-light, budget-friendly options that feel much more agile, like the <a href=\"https://runrepeat.com/uk/nike-interact-run\" rel=\"noopener\" target=\"_blank\">Nike Interact Run</a> or the <a href=\"https://runrepeat.com/uk/asics-gel-pulse-15\" rel=\"noopener\" target=\"_blank\">ASICS Gel Pulse 15</a>.</p>\n<p></p>"
     },
+    "adidas-zenboost": {
+      "brand": "adidas",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Narrow heel limits lateral support",
+        "Breathability is a disappointment",
+        "Grip could be a bit higher",
+        "Not ideal for heavier runners"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "tempo",
+            "text": "Tempo"
+          },
+          {
+            "slug": "daily-running",
+            "text": "Daily running"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "heel-strike",
+            "text": "Heel strike"
+          },
+          {
+            "slug": "forefoot-strike",
+            "text": "Forefoot/Midfoot strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          },
+          {
+            "slug": "wide",
+            "text": "Wide"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Cushioned",
+        "Removable insole"
+      ],
+      "hasPlateSection": false,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41355/adidas-zenboost-26034919-720.jpg",
+      "intro": "Two years ago, we tested the EVO SL and immediately knew it marked a turning point for running shoes. We believe the adidas Zenboost is doing exactly the same for the budget-friendly category. We discovered an incredible combination of low weight, high energy return, a fun-filled ride, and exceptional versatility. In our view, it fully deserves a place in the Adizero lineup. Sure, the upper quality, breathability and outsole grip leave room for improvement, but this is the most impressive £90 running shoe we've ever tested. Period.",
+      "latestVersion": null,
+      "msrpGbp": 100,
+      "name": "adidas Zenboost",
+      "pageValues": {
+        "39": "both-sides-semi",
+        "40": "none",
+        "41": true,
+        "45": false
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": null,
+      "productId": 41355,
+      "pros": [
+        "Fantastic energy return",
+        "Insane value for the money",
+        "Suitable for all paces",
+        "Flexible forefoot promotes feet strength",
+        "Gusseted tongue helps secure the midfoot",
+        "Slightly roomier fit than usual for adidas",
+        "Excellent option for beginners",
+        "Lighter than the EVO SL",
+        "Excellent balance of cushioning and ground feel",
+        "Handles tempo work with ease"
+      ],
+      "releasedAt": "2026-06-01",
+      "runrepeatUrl": "https://runrepeat.com/uk/adidas-zenboost",
+      "score": 88,
+      "scrapedAt": "2026-12-01T18:36:25.714Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
+    },
     "allbirds-tree-dasher-2-0": {
       "brand": "Allbirds",
       "categorySlug": "running-shoes",
@@ -7524,6 +7611,85 @@
       "scrapedAt": "2026-07-26T21:56:50.243Z",
       "whoShouldBuy": "<p>We tested the Dynablast 5 in the lab and found that it’s:</p>\n<ul>\n<li>Perfect for fans of the Novablast line who disliked versions 4 and 5 for its exaggerated midsole width.</li>\n<li>Ideal for runners seeking a daily trainer with solid durability at a very reasonable cost.</li>\n<li>A strong choice for forefoot or midfoot strikers wanting a single shoe for 2–3 runs a week without overspending.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>We believe that the Dynablast 5 is not the best choice for runners seeking strong bounce or responsiveness. In our lab tests, we found that its FF Blast+ foam delivers low energy return, making the ride feel far from springy. If lively cushioning matters to you, we suggest looking at slightly pricier alternatives like the <a href=\"https://runrepeat.com/uk/adidas-supernova-rise-2\" rel=\"noopener\" target=\"_blank\">adidas Supernova Rise 2</a> or the <a href=\"https://runrepeat.com/uk/asics-novablast-5\" rel=\"noopener\" target=\"_blank\">ASICS Novablast 5</a>.</p>\n\n    \n    \n\n<p>Additionally, we think the Dynablast 5 may not suit runners who need a roomy toebox. Our assessment indicates that its low-volume front can create some unwanted pressure, limiting comfort during longer runs. If space is a priority, we recommend the <a href=\"https://runrepeat.com/uk/new-balance-fresh-foam-x-880-v-14\" rel=\"noopener\" target=\"_blank\">New Balance Fresh Foam X 880 v14</a>, which offers a broader fit while maintaining excellent versatility for daily training.</p>\n<p></p>"
+    },
+    "asics-dynablast-6": {
+      "brand": "ASICS",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Limited energy return",
+        "Maybe a bit too stiff",
+        "High stack may overwhelm beginners",
+        "Heavier than before"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "daily-running",
+            "text": "Daily running"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "forefoot-strike",
+            "text": "Forefoot/Midfoot strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Cushioned",
+        "Removable insole",
+        "Rocker"
+      ],
+      "hasPlateSection": false,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41382/asics-dynablast-6-26014363-720.jpg",
+      "intro": "ASICS proved with the Dynablast 5 that turning an older Novablast design into a more affordable shoe works, and the Dynablast 6 doubles down on that formula. In our lab tests, we found a massive improvement in traction, along with better comfort and stability. We also liked how it brings back the familiar design of the Novablast 4 at a lower price. Unfortunately, we were disappointed by the weak energy return, and the increased stiffness won't please everyone. Nonetheless, the Dynablast 6 is one of the strongest value-focused maximalist trainers available right now.",
+      "latestVersion": null,
+      "msrpGbp": 120,
+      "name": "ASICS Dynablast 6",
+      "pageValues": {
+        "39": "both-sides-semi",
+        "40": "extended-heel-collar",
+        "41": true,
+        "45": false
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": {
+        "name": "ASICS Dynablast 5",
+        "slug": "asics-dynablast-5"
+      },
+      "productId": 41382,
+      "pros": [
+        "Generous cushioning protects joints",
+        "More spacious than version 5",
+        "Very affordable for a max-stack shoe",
+        "Balanced drop works for all footstrikes",
+        "Incredible outsole grip",
+        "Impressive fit with semi-gusseted tongue",
+        "Very stable for being a neutral shoe",
+        "Rockered forefoot creates smooth transitions",
+        "Ideal for daily runs",
+        "Extra tongue padding"
+      ],
+      "releasedAt": null,
+      "runrepeatUrl": "https://runrepeat.com/uk/asics-dynablast-6",
+      "score": 85,
+      "scrapedAt": "2026-12-01T18:36:26.654Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
     },
     "asics-gel-contend-8": {
       "brand": "ASICS",
@@ -18123,6 +18289,93 @@
       "whoShouldBuy": "<p>We think that the HOKA Clifton 11 can be a good option for:</p>\n<ul>\n<li>Those who liked version 10 and want minor updates without changing the overall Clifton feel.</li>\n<li>Runners who focus on easy paces and prefer a snug fit with plenty of everyday comfort.</li>\n<li>Heel strikers looking for a stable, protective shoe with a high drop.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>HOKA unfortunately sticks with the CMEVA midsole in the Clifton 11, and that means limited bounce, period. If energy return is important to you, we recommend checking out the <a href=\"https://runrepeat.com/uk/saucony-endorphin-azura\" rel=\"noopener\" target=\"_blank\">Saucony Endorphin Azura</a> or <a href=\"https://runrepeat.com/uk/adidas-supernova-prima-3\" rel=\"noopener\" target=\"_blank\">adidas Supernova Prima 3</a> instead.</p>\n\n    \n    \n\n<p>We also think the high stack of the Clifton 11 won’t suit runners who dislike max-stack shoes. For them, the <a href=\"https://runrepeat.com/uk/hoka-mach-7\" rel=\"noopener\" target=\"_blank\">HOKA Mach 7</a> is a great alternative that offers more bounce while also being a more versatile option.</p>\n<p></p>"
     },
+    "hoka-clifton-11-gtx": {
+      "brand": "HOKA",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Poor energy return",
+        "Premium pricing can feel steep",
+        "Low toebox ceiling restricts internal volume",
+        "Less flexible than non-waterproof version"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "daily-running",
+            "text": "Daily running"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "heel-strike",
+            "text": "Heel strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          },
+          {
+            "slug": "wide",
+            "text": "Wide"
+          },
+          {
+            "slug": "extra-wide",
+            "text": "X-Wide"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Cushioned",
+        "Removable insole",
+        "Rocker"
+      ],
+      "hasPlateSection": false,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41474/hoka-clifton-11-gtx-26019667-720.jpg",
+      "intro": "The HOKA Clifton 11 GTX does exactly what we expect from a waterproof Clifton: it adds a GORE-TEX membrane while keeping the protective and stable ride of the regular model. We also found improved traction, extra comfort, and convenient speed laces. Unfortunately, the familiar drawbacks remain, and some are even worse. The shoe is heavier and stiffer than the regular version, while the poor energy return and premium price make it impossible to recommend beyond easy-paced running.",
+      "latestVersion": null,
+      "msrpGbp": 175,
+      "name": "HOKA Clifton 11 GTX",
+      "pageValues": {
+        "39": "both-sides-full",
+        "40": "extended-heel-collar",
+        "41": true,
+        "45": true
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": {
+        "name": "HOKA Clifton 9 GTX",
+        "slug": "hoka-clifton-9-gtx"
+      },
+      "productId": 41474,
+      "pros": [
+        "GORE-TEX upper keeps feet dry through rain",
+        "Wide heel platform feels stable",
+        "Excellent durability",
+        "360-degree reflective details improve visibility",
+        "Rockered shape helps heel strikers",
+        "Less tapered toebox than before",
+        "Traction improvement",
+        "Convenient and fast speed laces",
+        "Ideal for runners who need a high stack height",
+        "Works as intended for easy runs"
+      ],
+      "releasedAt": "2026-09-01",
+      "runrepeatUrl": "https://runrepeat.com/uk/hoka-clifton-11-gtx",
+      "score": 84,
+      "scrapedAt": "2026-12-01T18:36:27.629Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
+    },
     "hoka-clifton-9": {
       "brand": "HOKA",
       "categorySlug": "running-shoes",
@@ -20921,6 +21174,83 @@
       "scrapedAt": "2026-07-26T21:59:19.909Z",
       "whoShouldBuy": "<p>We recommend the Merrell Vapour Glove 6 if you:</p>\n<ul>\n<li>Seek a barefoot-style running shoe capable of handling both roads and light trails.</li>\n<li>Require a certain degree of protection in your minimalist trainers.</li>\n<li>Are in search of a durable zero-drop, barefoot shoe suitable not just for running, but also for cross-training and hiking.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>The Vapour Glove 6 might not be the right choice if you're after a zero-drop experience but still want some cushioning underfoot.</p>\n\n    \n    \n\n<p>This shoe puts significant demands on your foot muscles and bones, and it's essential to be fully prepared for the barefoot experience. If you're new to this style, we suggest starting with something like the <a href=\"https://runrepeat.com/uk/merrell-trail-glove-7\" rel=\"noopener\" target=\"_blank\">Merrell Trail Glove 7,</a> which offers a bit of cushioning while still being zero-drop.</p>\n<p></p>\n<p>Durability is another aspect to consider. The Vapour Glove 6's outsole tends to wear out quickly. In comparison, the <a href=\"https://runrepeat.com/uk/vibram-fivefingers-v-trek\" rel=\"noopener\" target=\"_blank\">Vibram FiveFingers V-Trek</a> performs better in our lab, despite its softer rubber. However, in the barefoot world, outsole durability is often a trade-off. If your primary concern is just having a zero-drop shoe, the <a href=\"https://runrepeat.com/uk/altra-paradigm-7\" rel=\"noopener\" target=\"_blank\">Altra Paradigm 7</a> excels in this area.</p>"
+    },
+    "merrell-vapor-glove-7": {
+      "brand": "Merrell",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Price hike",
+        "Heavier than the previous gen",
+        "Non-removable insole",
+        "Not roomy enough for very wide feet"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "daily-running",
+            "text": "Daily running"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "forefoot-strike",
+            "text": "Forefoot/Midfoot strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          }
+        ]
+      },
+      "features": [
+        "Sockless wear",
+        "Sustainable"
+      ],
+      "hasPlateSection": false,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41557/merrell-vapor-glove-7-26027707-720.jpg",
+      "intro": "Merrell took its time with the Vapour Glove 7, and we found that this long-awaited update brings some meaningful improvements. Our lab tests confirmed that the upgraded Vibram outsole delivers better traction and durability. We also loved how the shoe stays true to its barefoot identity, retaining its natural feel and excellent everyday versatility. On the downside, the added weight and significant price hike are hard to ignore. In our view, it's definitely a step forward for the series, but not without some clear compromises.",
+      "latestVersion": null,
+      "msrpGbp": 110,
+      "name": "Merrell Vapor Glove 7",
+      "pageValues": {
+        "39": "one-side-full",
+        "40": "none",
+        "41": false,
+        "45": false
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": {
+        "name": "Merrell Vapor Glove 6",
+        "slug": "merrell-vapor-glove-6"
+      },
+      "productId": 41557,
+      "pros": [
+        "Versatile for running, walking, easy trails and gym",
+        "Exceptional ground feel for barefoot runners",
+        "Sole twists readily around uneven surfaces",
+        "Flat platform allows a natural stance",
+        "Improved grip from new Vibram rubber",
+        "Reinforced toe area",
+        "Burrito tongue secures the midfoot nicely",
+        "Outsole lasts longer than before",
+        "Very low longitudinal stiffness",
+        "Tongue and laces feel much better now"
+      ],
+      "releasedAt": "2027-02-22",
+      "runrepeatUrl": "https://runrepeat.com/uk/merrell-vapor-glove-7",
+      "score": 79,
+      "scrapedAt": "2026-12-01T18:36:28.619Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
     },
     "mizuno-neo-vista": {
       "brand": "Mizuno",
@@ -35950,6 +36280,96 @@
       "whoShouldBuy": "<p>We believe that the Saucony Endorphin Speed 5 is a perfect match for:</p>\n<ul>\n<li>Runners who love the Endorphin Speed series and upgrade yearly, as it keeps the same bouncy, fun spirit alive.</li>\n<li>Anyone looking for a versatile shoe with excellent energy return but without the stiffness of a carbon-plated super trainer.</li>\n<li>Those who want a single shoe for everything (including racing) without compromising flexibility or performance.</li>\n<li>Heel strikers who felt previous versions lacked support.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>We think the Endorphin Speed 5 isn’t the best choice if maximum shock absorption is your priority. While it remains lightweight and fun, in our experience, it can’t match the ultra-cushioned feel of maximalist shoes like the <a href=\"https://runrepeat.com/uk/saucony-endorphin-trainer\" rel=\"noopener\" target=\"_blank\">Saucony Endorphin Trainer</a> or the <a href=\"https://runrepeat.com/uk/mizuno-neo-zen\" rel=\"noopener\" target=\"_blank\">Mizuno Neo Zen</a>. From our perspective, those tackling longer efforts may want something more plush and protective underfoot.</p>\n\n    \n    \n\n<p>Additionally, the third price hike in a row might deter some. For a lower-cost, high-performance alternative, we suggest looking at the <a href=\"https://runrepeat.com/uk/adidas-adizero-evo-sl\" rel=\"noopener\" target=\"_blank\">adidas Adizero EVO SL</a> or the <a href=\"https://runrepeat.com/uk/new-balance-fuel-cell-rebel-v-5\" rel=\"noopener\" target=\"_blank\">New Balance FuelCell Rebel v5</a>.</p>\n<p></p>"
     },
+    "saucony-endorphin-speed-6": {
+      "brand": "Saucony",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Another price increase",
+        "Less energy return than v5",
+        "Tapered toebox may squeeze your toes",
+        "Poor rubber coverage in the heel"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "tempo",
+            "text": "Tempo"
+          },
+          {
+            "slug": "competition",
+            "text": "Competition"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "forefoot-strike",
+            "text": "Forefoot/Midfoot strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          },
+          {
+            "slug": "wide",
+            "text": "Wide"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Cushioned",
+        "Removable insole",
+        "Rocker"
+      ],
+      "hasPlateSection": true,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41459/saucony-endorphin-speed-6-26048154-720.jpg",
+      "intro": "The Saucony Endorphin Speed 6 is a polarising update that we believe will divide longtime fans of the series. Through our lab tests and runs, we discovered a fantastic shoe that definitely moves away from its agile, speedwork-focused DNA, trading some of its playful and raw character for greater comfort and stability. We really liked the softer foam and the redesigned plastic plate, which make the shoe less demanding without sacrificing its effectiveness. However, this evolution toward the super trainer category comes at a cost: the series is gradually losing what made the original Endorphin Speed so special.",
+      "latestVersion": null,
+      "msrpGbp": 180,
+      "name": "Saucony Endorphin Speed 6",
+      "pageValues": {
+        "39": "both-sides-semi",
+        "40": "extended-heel-collar",
+        "41": true,
+        "45": false
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": {
+        "name": "Saucony Endorphin Speed 5",
+        "slug": "saucony-endorphin-speed-5"
+      },
+      "productId": 41459,
+      "pros": [
+        "Excellent versatility for all paces and distances",
+        "More impact protection under the forefoot",
+        "Softer midsole than before",
+        "Keeps the same weight despite adding stack",
+        "Grippier outsole",
+        "Broad platform supports stable landings",
+        "Foam remains consistent in winter",
+        "Rocker promotes quick-rolling transitions",
+        "Lower drop suits midfoot and forefoot strikers",
+        "Ideal as a do-it-all running shoe",
+        "Upper keeps breathability but adds comfort",
+        "Improved for the marathon distance",
+        "Redesigned plastic plate"
+      ],
+      "releasedAt": null,
+      "runrepeatUrl": "https://runrepeat.com/uk/saucony-endorphin-speed-6",
+      "score": 91,
+      "scrapedAt": "2026-12-01T18:36:29.961Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
+    },
     "saucony-endorphin-trainer": {
       "brand": "Saucony",
       "categorySlug": "running-shoes",
@@ -38266,6 +38686,83 @@
       "whoShouldBuy": "<p>The Skechers Aero Burst is a breath of fresh air for the brand, deserving its own new series, and it’s ideal for:</p>\n<ul>\n<li>Runners who want a super-comfortable shoe with plenty of foam underfoot.</li>\n<li>Fans of modern running shoes with rockered designs, especially heel strikers.</li>\n<li>Anyone looking for a long-run specific option at a reasonable price given today’s market and its features.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>We think the Aero Burst is not the best option for runners with wide or high-volume feet. In our lab we found its toebox low and narrow, and from our perspective, those who usually need extra toe splay may struggle with rubbing or discomfort. For a more accommodating fit, we believe the <a href=\"https://runrepeat.com/uk/adidas-ultraboost-5\" rel=\"noopener\" target=\"_blank\">adidas Ultraboost 5</a> is a better alternative.</p>\n\n    \n    \n\n<p>Additionally, we are convinced that weight is the biggest drawback of the Aero Burst. If you want something lighter, we recommend the <a href=\"https://runrepeat.com/uk/asics-novablast-5\" rel=\"noopener\" target=\"_blank\">ASICS Novablast 5</a>, which delivers the same maximalist midsole in a far less bulky package, or the <a href=\"https://runrepeat.com/uk/nike-vomero-plus\" rel=\"noopener\" target=\"_blank\">Nike Vomero Plus</a>, which balances plush cushioning with a lighter build.</p>\n<p></p>"
     },
+    "skechers-aero-elite": {
+      "brand": "Skechers",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Durability concerns",
+        "Higher drop than stated by SKX",
+        "Extremely narrow fit",
+        "Outsole needs to improve"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "competition",
+            "text": "Competition"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "heel-strike",
+            "text": "Heel strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Cushioned",
+        "Carbon plate",
+        "Removable insole",
+        "Rocker"
+      ],
+      "hasPlateSection": true,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41541/skechers-aero-elite-26009879-720.jpg",
+      "intro": "Skechers wants to change how runners see the brand, and we think the Aero Elite is a huge step in the right direction. In our lab tests, we discovered a remarkably lightweight super shoe with impressive energy return and cushioning that rivals far more expensive options. Unfortunately, the extremely narrow fit won't work for everyone, while the outsole needs improvement. Nonetheless, we believe the Elite is the perfect finishing touch to an already impressive Aero lineup, giving Skechers exactly what it needed to change its reputation among serious runners.",
+      "latestVersion": null,
+      "msrpGbp": 225,
+      "name": "Skechers Aero Elite",
+      "pageValues": {
+        "39": "sock-like",
+        "40": "none",
+        "41": true,
+        "45": true
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": null,
+      "productId": 41541,
+      "pros": [
+        "Exceptional value",
+        "Very low weight",
+        "Versatile for all road racing distances",
+        "Amazing lockdown from knit tongue",
+        "Innovative plate offers unique construction",
+        "Aggressive rocker promotes forward rolling",
+        "High bounce from modern A-TPU foam",
+        "Fantastic breathability",
+        "Impressive upper quality",
+        "Maxed-out heel stack height"
+      ],
+      "releasedAt": "2026-10-01",
+      "runrepeatUrl": "https://runrepeat.com/uk/skechers-aero-elite",
+      "score": 87,
+      "scrapedAt": "2026-12-01T18:36:30.625Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
+    },
     "skechers-aero-razor": {
       "brand": "Skechers",
       "categorySlug": "running-shoes",
@@ -39112,6 +39609,88 @@
       "scrapedAt": "2026-08-03T09:54:25.514Z",
       "whoShouldBuy": "<p>We analysed the Topo Atmos 2 and concluded that:</p>\n<ul>\n<li>It's a great upgrade over the original Atmos, especially if you wanted a softer and more comfortable ride.</li>\n<li>The roomy, anatomical toebox is an excellent match for runners with high-volume feet.</li>\n<li>Midfoot strikers with wide feet will enjoy this shoe for easy daily miles.</li>\n<li>It's also a great choice for anyone looking for a mid-drop running shoe that works well for all-day wear.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>The extremely spacious toebox of the Atmos 2 may feel overly roomy for runners with narrow feet, making it harder to achieve a secure lockdown. Instead, we recommend the <a href=\"https://runrepeat.com/uk/asics-novablast-6\" rel=\"noopener\" target=\"_blank\">ASICS Novablast 6</a> and the <a href=\"https://runrepeat.com/uk/saucony-triumph-23\" rel=\"noopener\" target=\"_blank\">Saucony Triumph 23</a>.</p>\n\n    \n    \n\n<p>We also found that the Atmos 2 lacks the energy return needed for a truly versatile ride, which could be a deal-breaker for some runners. Instead, the <a href=\"https://runrepeat.com/uk/adidas-ultraboost-5\" rel=\"noopener\" target=\"_blank\">Adidas Ultraboost 5</a> combines a wide-foot-friendly fit with a noticeably more energetic and responsive underfoot feel.</p>\n<p></p>"
+    },
+    "topo-aura-2": {
+      "brand": "Topo Athletic",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Higher drop than expected",
+        "Firm, low-bounce foam",
+        "Heavier than most rivals",
+        "Price feels unjustified by dated foam"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "stability",
+            "text": "Stability"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "daily-running",
+            "text": "Daily running"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "heel-strike",
+            "text": "Heel strike"
+          },
+          {
+            "slug": "forefoot-strike",
+            "text": "Forefoot/Midfoot strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          },
+          {
+            "slug": "wide",
+            "text": "Wide"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Cushioned",
+        "Removable insole"
+      ],
+      "hasPlateSection": false,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41464/topo-aura-2-26027658-720.jpg",
+      "intro": "More foam, better traction, and improved comfort sound like an easy win, but the Topo Aura 2 also comes with some serious compromises. We were impressed by its extra-wide, foot-shaped toebox and excellent support, a rare combination among stability shoes. Unfortunately, the added weight, disappointing energy return, and higher price are hard to overlook. In our opinion, this isn't the most versatile stability trainer, but it's a perfect match for wide-footed runners who prioritise stability and comfort.",
+      "latestVersion": null,
+      "msrpGbp": 165,
+      "name": "Topo Aura 2",
+      "pageValues": {
+        "39": "none",
+        "40": "none",
+        "41": true,
+        "45": false
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": null,
+      "productId": 41464,
+      "pros": [
+        "Exceptionally roomy toebox",
+        "Fantastic stability from heel to toe",
+        "Firm heel counter offers strong rearfoot support",
+        "Comfortable and durable upper",
+        "Improved traction",
+        "Plush tongue padding reduces lace pressure",
+        "Best Topo for heel strikers",
+        "Moderate forefoot rocker feels natural",
+        "Versatile and comfy for walking"
+      ],
+      "releasedAt": "2026-08-03",
+      "runrepeatUrl": "https://runrepeat.com/uk/topo-aura-2",
+      "score": 84,
+      "scrapedAt": "2026-12-01T18:36:31.633Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
     },
     "topo-cyclone-3": {
       "brand": "Topo Athletic",
