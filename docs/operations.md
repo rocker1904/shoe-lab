@@ -131,7 +131,10 @@ and status API failures cannot change CI or deployment eligibility.
 `git diff --quiet -- data/details.json` immediately after that step — so on a
 typical Monday, where no new shoes were listed, it is skipped and the weekly
 footprint stays at the metrics budget. When new shoes did land, it runs so
-they are never left undated. The manual details refresh always runs it.
+the listing can date the ones whose page gives no date. If it fails they are
+published undated, and stay so until a curated month or a later successful run
+dates them (§Where failures are contained). The manual details refresh always
+runs it.
 
 ## Where failures are contained
 
@@ -147,11 +150,13 @@ finds outside the refresh chain is commit-status reporting and the drift reporte
   One permanently broken shoe page must not discard a completed metrics
   scrape every week. Failed slugs simply stay absent from `details.json` and
   are retried next week; the step still shows red in the run.
-- **`refresh-details.yml`, `scrape:releases`** — a drifted supplement must not
-  discard a full details crawl (its budget is
-  docs/scraping.md §Politeness). `build:dataset` works without
-  `release-years.json`, and shoes already dated by it keep their previous
-  values.
+- **`refresh-metrics.yml` and `refresh-details.yml`, `scrape:releases`** — a
+  drifted supplement must not discard a completed metrics scrape or a full
+  details crawl (its budget is docs/scraping.md §Politeness). `build:dataset`
+  works without `release-years.json`, and shoes already dated by it keep their
+  previous values. A shoe first listed while it is failing has no listing year
+  to fall back on (§The weekly release supplement); the step still shows red
+  in the run.
 - **`ci.yml`, `report-statuses`** — the job and each independent status write
   are non-fatal because commit-list visibility must neither block Deploy nor
   discard the other contexts when one API call fails. The Actions run and

@@ -27,6 +27,9 @@ jobs:
         run: npm -w scraper run scrape:details
       - name: Release supplement (only if new shoes appeared)
         # Deliberately not a weekly cost (docs/operations.md §The weekly release supplement).
+        # Non-fatal: a failed supplement must not discard a completed metrics scrape
+        # (docs/operations.md §Where failures are contained).
+        continue-on-error: true
         run: |
           if ! git diff --quiet -- data/details.json; then
             npm -w scraper run scrape:releases
