@@ -173,11 +173,11 @@ and already-sanitised HTML at the two HTML boundaries.
   see a fleet-wide payload drift: `extractDetails` degrades field by field on
   purpose, so a renamed or moved block arrives as an empty field on every shoe
   rather than as an error, and the join publishes it. Only the comparison with
-  what shipped last time can. All of `git log -- data/shoes.json` is two
-  refreshes deep, and both moved these aggregates by 0.0 %; the fleet gained
-  five shoes on one of them and has only ever *lost* shoes to a curation edit,
-  never to a scrape. So each bound is far wider than a real week and still
-  narrower than a blanking:
+  what shipped last time can. No refresh in `git log -- data/shoes.json` has
+  shrunk the fleet — the most a scrape has removed is two delisted shoes, in a
+  week that added seven — and none has lost more than 0.4 % of published
+  readings. So each bound is far wider than a real week and still narrower
+  than a blanking:
   - **fleet size ≥ 95 % of the previous run**;
   - **no readmission** — a shoe absent from the previous fleet may not join it on
     a details record already on disk at the previous `builtAt`. That is the
