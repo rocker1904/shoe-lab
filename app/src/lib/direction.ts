@@ -41,7 +41,8 @@ export const DIRECTION: Record<string, Direction> = {
   'sweat-on-skin': 'lower', 'sweat-in-shoe': 'lower',
 
   'forefoot-stack': 'neutral', 'heel-stack': 'neutral', drop: 'neutral', rocker: 'neutral',
-  'rocker-heel': 'neutral', 'rocker-percent': 'neutral', 'rocker-height': 'neutral',
+  'rocker-forefoot-area': 'neutral', 'rocker-forefoot-spring': 'neutral', 'rocker-forefoot-apex': 'neutral',
+  'rocker-heel-area': 'neutral', 'rocker-heel-spring': 'neutral', 'rocker-heel-apex': 'neutral',
   'heel-padding': 'neutral', 'midsole-width-midfoot': 'neutral',
   'outsole-thickness': 'neutral', 'outsole-hardness': 'neutral', 'lug-depth': 'neutral',
   'midsole-softness': 'neutral', 'midsole-softness-22': 'neutral',
