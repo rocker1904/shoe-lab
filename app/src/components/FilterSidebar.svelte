@@ -89,9 +89,7 @@
   const nameFor = (e: ResolvedMetric, key: string): string => {
     if (e.kind === 'single') return e.units ? `${e.label} (${e.units})` : e.label;
     if (e.kind === 'pair') return `${e.label} — ${(key === e.current.key ? e.current : e.retired).generation}`;
-    const p = e.parts.find((x) => x.key === key)!;
-    if (p.zone) return `${e.label} — ${ZONE_LABEL[p.zone]}`;
-    return p.units ? `${p.label} (${p.units})` : p.label;
+    return `${e.label} — ${ZONE_LABEL[e.parts.find((x) => x.key === key)!.zone]}`;
   };
   const retiredFor = (e: ResolvedMetric, key: string): boolean => {
     if (e.kind === 'single') return e.retired;
@@ -99,14 +97,13 @@
     return e.parts.find((p) => p.key === key)?.retired ?? false;
   };
   /**
-   * A colocated entry renders two controls under one heading, so each needs its zone on screen.
+   * A zone pair renders two controls under one heading, so each needs its zone on screen.
    * Without it the coverage rows above read as labels for the controls below and name the wrong
    * one — the accessible name is right, so it misleads sighted users only.
    */
   const legendFor = (e: ResolvedMetric, key: string): string => {
     if (e.kind !== 'colocated') return '';
-    const p = e.parts.find((x) => x.key === key)!;
-    return p.zone ? ZONE_LABEL[p.zone] : p.label;
+    return ZONE_LABEL[e.parts.find((x) => x.key === key)!.zone];
   };
 
   const pctOf = (key: string) => Math.round(coverageOf(population, key, idx).fraction * 100);

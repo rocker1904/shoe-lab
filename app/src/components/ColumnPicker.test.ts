@@ -136,12 +136,10 @@ describe('ColumnPicker metric entries', () => {
     } });
     expect(screen.getByRole('checkbox', { name: 'Retired category (retired)' })).toBeInTheDocument();
   });
-  it('files a colocated half under its primary group and keeps it separately selectable', async () => {
-    const tests = [
-      // the fixture's #65 gains the forefoot half it has in the real catalogue
-      ...TESTS.map((t) => (t.id === 65 ? { ...t, chartLabel: 'Energy return', secondaryTestIds: [66] } : t)),
-      labTest({ id: 66, slug: 'energy-return-forefoot', name: 'Energy return forefoot', groupId: null, primaryTestId: 65 }),
-    ];
+  it('files an ungrouped forefoot half under its heel half\'s group and keeps it separately selectable', async () => {
+    // the fixture's forefoot energy return carries no group, as upstream publishes it
+    const tests = TESTS;
+    expect(tests.find((t) => t.slug === 'energy-return-forefoot')!.groupId).toBeNull();
     const onchange = vi.fn();
     render(ColumnPicker, { props: { ...base, tests, idx: indexTests(tests), columns: [], onchange } });
     const cushioning = screen.getByText('Cushioning').parentElement!;

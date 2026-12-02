@@ -514,12 +514,13 @@ second line in Add filter and below its heading for as long as its range row is
 shown. The Add action names it as retired and repeats that consequence; its
 search matches both `retired` and the visible sentence. The line is static text,
 not a badge, control, live region or new focus stop. A uniformly retired
-colocated family shares one line. A superseded pair does not: each radio already
-states its own lifecycle, so a pair-wide line would make the current generation
-sound retired. Its retired generation does receive the Add-filter consequence
-when it is the selected generation being offered. Its lifecycle-explicit label
-already says `retired`, so the action's accessible name speaks that word once
-and then the consequence; unpaired labels still add `retired` explicitly.
+heel/forefoot pair shares one line. A superseded pair does not: each radio
+already states its own lifecycle, so a pair-wide line would make the current
+generation sound retired. Its retired generation does receive the Add-filter
+consequence when it is the selected generation being offered. Its
+lifecycle-explicit label already says `retired`, so the action's accessible
+name speaks that word once and then the consequence; unpaired labels still add
+`retired` explicitly.
 
 The usual Add-filter row measures 32.8px at both 360px and 1200px; the retired
 second line takes the tallest row to 41.4px. The browser guard keeps ordinary

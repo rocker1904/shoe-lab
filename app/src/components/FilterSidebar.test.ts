@@ -488,6 +488,32 @@ describe('FilterSidebar filter set management', () => {
     expect(screen.getByRole('group', { name: /^Stiffness/ })).toBeInTheDocument();
   });
 
+  it('renders a listed member of a linked, undeclared family as one metric of its own', () => {
+    // The published softness family's shape: a primary drawn in one chart with a cold reading under
+    // an axis caption that names neither (docs/app.md §Columns and sorting).
+    const tests = [...TESTS,
+      labTest({ id: 90, slug: 'softness-in-cold', name: 'Softness in cold', units: '%', chartLabel: 'Soft ←→ Firm', secondaryTestIds: [91] }),
+      labTest({ id: 91, slug: 'foam-in-cold', name: 'Foam in cold', units: '%', primaryTestId: 90 }),
+    ];
+    const population = FLEET.map((s, i) => ({
+      ...s, values: { ...s.values, '90': 10 + i, ...(i < 2 ? { '91': 20 + i } : {}) },
+    }));
+    const view = defaultView();
+    view.rows = ['foam-in-cold'];
+    const { container } = render(FilterSidebar, { props: {
+      data: { ...data, tests, shoes: population }, view, onchange: vi.fn(), population,
+    } });
+    const sections = [...container.querySelectorAll('section.metric')]
+      .filter((s) => /cold|Soft/.test(s.textContent ?? ''));
+    expect(sections).toHaveLength(1);
+    const section = within(sections[0] as HTMLElement);
+    expect(section.getByRole('heading').textContent).toMatch(/^Foam in cold \(%\)/);
+    expect(section.getAllByRole('group')).toHaveLength(1);
+    expect(section.getByRole('group', { name: /^Foam in cold/ })).toBeInTheDocument();
+    expect(section.getByText('2 / 5 measured')).toBeInTheDocument();
+    expect(within(container).queryByText(/Soft ←→ Firm/)).toBeNull();
+  });
+
   it('warns before adding a retired single and keeps the warning on its added row', async () => {
     const onchange = vi.fn();
     const { container } = render(FilterSidebar, {
