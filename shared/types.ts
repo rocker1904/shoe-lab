@@ -2,8 +2,9 @@ export type TestType = 'float' | 'score' | 'percent' | 'bool' | 'rating' | 'opti
 export type MethodStatus = 'retired' | null;
 /**
  * `previousId`/`updateId` are RunRepeat's own supersession chain and `primaryTestId`/
- * `secondaryTestIds` its heel/forefoot pairing; both are carried raw for a later presentation
- * pass (docs/scraping.md §Test lineage). Readings are **not** comparable across a supersession.
+ * `secondaryTestIds` the readings it draws in one chart; both are carried raw
+ * (docs/scraping.md §Test lineage). The app pairs supersessions but does not group by the chart
+ * links. Readings are **not** comparable across a supersession.
  */
 export interface LabTest {
   id: number; slug: string; name: string; type: TestType; units: string; groupId: string | null;

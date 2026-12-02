@@ -23,8 +23,8 @@ export function zoneOf(v: ViewState): Zone | null {
  *
  * `rows` and `generations` need no attention, for the same reason in two forms: every zone-paired
  * key is curated, so a hand-added row can never name one (docs/app.md §Filters), and the declared
- * zone pairs resolve as `colocated` ahead of the catalogue's own links, so a zone key can never be
- * the current generation of a supersession either (docs/app.md §Model lineage).
+ * zone pairs resolve as `colocated` ahead of supersession, so a zone key can never be the current
+ * generation of a supersession either (docs/app.md §Columns and sorting).
  */
 export function projectZone(v: ViewState, zone: Zone): ViewState {
   const next = structuredClone(v);

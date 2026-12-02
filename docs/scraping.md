@@ -393,10 +393,13 @@ resolved method status beside them:
   one chart: heel/forefoot measurements and a multi-reading softness family.
   This relationship is independent of supersession, so one test can belong to
   both. Secondary ids preserve source order but keep only distinct positive
-  integers and never name their own test.
-- **`chartLabel`** — the shared family name for such a pair ("Shock
-  absorption", "Energy return"). It does **not** disambiguate a supersession:
-  both generations of a pair carry the same label, or none.
+  integers and never name their own test. The app does **not** group by these
+  links; it groups only the heel/forefoot pairs it declares
+  (docs/app.md §Columns and sorting).
+- **`chartLabel`** — the shared caption for such a chart ("Shock absorption",
+  or an axis caption such as "Soft ←→ Firm"), which the app does not display.
+  It does **not** disambiguate a supersession: both generations of a pair carry
+  the same label, or none.
 - **`isNew` is unreliable and must not be read as "current method".** Tests 59
   and 55 are the current generation of their pairs — 14 and 27 name them in
   `updateId` — yet both report `isNew: false`, exactly as their superseded

@@ -1171,32 +1171,38 @@ rather than the raw catalogue, so a superseded pair is one entry and a
 heel/forefoot split is one entry. The picker groups by the dataset's test
 groups, with the tests carrying no `groupId` collected under **Other** — that
 gap is upstream's shape, not a bug here (docs/scraping.md §Data quirks). A
-colocated entry takes its **primary's** group, which is what moves the forefoot
-halves beside their heel counterparts. Both halves stay separately checkable
-and separately sortable: a forefoot striker wants the forefoot number, and
-merging them would destroy the distinction.
+heel/forefoot pair takes its **heel** half's group, which is what moves a
+forefoot half upstream files under no group beside its heel counterpart. Both
+halves stay separately checkable and separately sortable: a forefoot striker
+wants the forefoot number, and merging them would destroy the distinction.
 
-The two catalogue relationships can overlap. A complete supersession pair is
-authoritative: its tests stay in the generation control and are excluded when
-colocated families are assembled, because readings across that pair are not
-comparable (docs/scraping.md §Test lineage). The remaining family members still
-resolve, degrading to singles where only one remains. `lineage.test.ts` holds
-the published catalogue to the stronger result: every numeric test resolves
-exactly once.
+**Only a declared pair groups.** The catalogue also links tests it draws in one
+chart (`primaryTestId` / `secondaryTestIds`, docs/scraping.md §Test lineage),
+and `metricEntries` does not read those links. A pair is one test run read at
+two ends of a shoe, which is what lets it render both ranges always under one
+coverage figure (§Coverage). Upstream's chart families are not that: the
+softness family links a current method to its cold-weather differences and to
+another foam's method, under the axis caption "Soft ←→ Firm". Grouped, it
+would put a heading over tests that caption does not name, a range nobody
+asked for, and one coverage figure true of neither. So a linked test resolves
+as whatever it would be alone — single or supersession pair — with its own
+name, units, group and method status, and `lineage.test.ts` holds the published
+catalogue to exactly the declared pairs as grouped entries and every numeric
+test resolving exactly once.
 
 The four heel/forefoot pairs — stack, energy return, shock absorption, midsole
-width — are **declared** in `ZONE_PAIRS`, because the catalogue links only two
-of them and carries no notion of zone at all. The declaration is authoritative
-where it applies: it names the heading, orders the halves forefoot-first, and
-puts `zone` on each part. `parts[].label` stays the full test name, so the
+width — are **declared** in `ZONE_PAIRS`, because the catalogue carries no
+notion of zone. The declaration names the heading, orders the halves
+forefoot-first, and puts `zone` on each part. `parts[].label` stays the full test name, so the
 column picker can still tell "Forefoot stack" from "Heel stack". A declared
 pair takes its group from the **heel** half. Pairs are never inferred from a
-slug or a name pattern — `heel-padding-durability` has no forefoot
-counterpart, `forefoot-traction`'s secondary is unpublished, and an upstream
-rename would silently regroup the sidebar.
+slug, a name pattern or upstream's links — `heel-padding-durability` has no
+forefoot counterpart, `forefoot-traction`'s secondary is unpublished, and an
+upstream rename would silently regroup the sidebar. A new heel/forefoot pair
+upstream therefore appears as two singles until it is declared.
 
-Agreement with the catalogue is asserted by `lineage.test.ts`, **not** thrown
-at runtime: a pair whose slugs are absent is skipped silently, because
+That both halves of every pair name a published numeric test, and resolve as
+one entry, is asserted by `lineage.test.ts`, **not** thrown at runtime: a pair whose slugs are absent is skipped silently, because
 `metricEntries` is called on partial catalogues throughout the suite — including
 single-half cases it must degrade rather than reject — and a throwing validator
 would take the app down with them. When that assertion fires, read
@@ -1214,7 +1220,7 @@ without that the price filter would disappear.
 
 Every test-shaped resolved key carries whether its catalogue test explicitly
 says `methodStatus: "retired"`: numeric singles, both generations of a
-superseded pair, and each part of a colocated family. The comparison is exact,
+superseded pair, and each half of a heel/forefoot pair. The comparison is exact,
 so an older cached catalogue with no field, or a future value this build does
 not know, makes no retirement claim. Shoe fields and synthetic scores have no
 test status. Status is catalogue metadata only; coverage, release dates,

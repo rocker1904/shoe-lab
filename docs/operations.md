@@ -216,9 +216,11 @@ the run red until the shift is taken deliberately
 
 `check:live` is not the only drift detector. `lineage.test.ts` asserts the
 declared heel/forefoot pairs (docs/app.md §Columns and sorting) against the
-committed `data/shoes.json`, so an upstream **rename or unlink** of one of
-those eight tests turns the refresh-dispatched CI red before deploy. Fix the
-declaration to match the new catalogue; do not delete the assertion.
+committed `data/shoes.json`, so an upstream **rename** of one of those eight
+tests, or one stopping being numeric, turns the refresh-dispatched CI red
+before deploy. Fix the declaration to match the new catalogue; do not delete
+the assertion. How upstream links its tests is not asserted: the app does not
+read the links, so relinking changes nothing on screen.
 
 `direction.test.ts` is the second such guard, over
 `app/src/lib/direction.ts` (docs/app.md §Theming). It reads the **full**

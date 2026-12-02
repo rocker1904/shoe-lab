@@ -738,13 +738,9 @@ describe('FilterSidebar metric entries', () => {
     expect(retired).toHaveAttribute('aria-checked', 'true');
     expect(retired).toHaveTextContent('retired method (HA)');
   });
-  it('shares one status line across a uniformly retired colocated family', () => {
-    const tests = [...TESTS,
-      labTest({ id: 101, slug: 'retired-family', name: 'Retired family', chartLabel: 'Retired family', secondaryTestIds: [102], methodStatus: 'retired' }),
-      labTest({ id: 102, slug: 'retired-family-other', name: 'Retired family other', primaryTestId: 101, methodStatus: 'retired' }),
-    ];
+  it('shares one status line across a uniformly retired heel/forefoot pair', () => {
+    const tests = TESTS.map((t) => (t.slug.startsWith('midsole-width-in-the-') ? { ...t, methodStatus: 'retired' as const } : t));
     const view = defaultView();
-    view.rows = ['retired-family'];
     const { container } = render(FilterSidebar, { props: {
       data: { ...data, tests }, view, onchange: vi.fn(), population: FLEET,
     } });

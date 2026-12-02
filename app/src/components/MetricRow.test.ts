@@ -28,12 +28,12 @@ const colocated = metricEntries([
   labTest({ id: 66, slug: 'energy-return-forefoot', name: 'Energy return forefoot', primaryTestId: 65 }),
 ])[0]!;
 const retiredColocated = metricEntries([
-  labTest({ id: 101, slug: 'retired-family', name: 'Retired family', chartLabel: 'Retired family', secondaryTestIds: [102], methodStatus: 'retired' }),
-  labTest({ id: 102, slug: 'retired-family-other', name: 'Retired family other', primaryTestId: 101, methodStatus: 'retired' }),
+  labTest({ id: 6, slug: 'heel-stack', name: 'Heel stack', units: 'mm', methodStatus: 'retired' }),
+  labTest({ id: 5, slug: 'forefoot-stack', name: 'Forefoot stack', units: 'mm', methodStatus: 'retired' }),
 ])[0]!;
 const mixedColocated = metricEntries([
-  labTest({ id: 103, slug: 'mixed-family', name: 'Mixed family', chartLabel: 'Mixed family', secondaryTestIds: [104], methodStatus: 'retired' }),
-  labTest({ id: 104, slug: 'mixed-family-other', name: 'Mixed family other', primaryTestId: 103 }),
+  labTest({ id: 6, slug: 'heel-stack', name: 'Heel stack', units: 'mm', methodStatus: 'retired' }),
+  labTest({ id: 5, slug: 'forefoot-stack', name: 'Forefoot stack', units: 'mm' }),
 ])[0]!;
 // Dremel dent depth in mm, so lower is the more durable shoe — the metric the sidebar was silent
 // about while the phone header renames it `Outsole wear` for exactly that reason.
@@ -220,11 +220,11 @@ describe('MetricRow colocated', () => {
     expect(screen.queryByText('Heel')).toBeNull();
   });
   it('shares one retirement consequence only when every part has retired', () => {
-    setup(retiredColocated, { chosen: 'retired-family' });
+    setup(retiredColocated, { chosen: 'forefoot-stack' });
     expect(screen.getAllByText('Not used on newer shoes')).toHaveLength(1);
 
     cleanup();
-    setup(mixedColocated, { chosen: 'mixed-family' });
+    setup(mixedColocated, { chosen: 'forefoot-stack' });
     expect(screen.queryByText('Not used on newer shoes')).toBeNull();
   });
 });

@@ -152,37 +152,28 @@ describe('metricEntries', () => {
       labTest({ id: 70, slug: 'midsole-softness-22', name: 'Midsole softness', previousId: 11 }),
     ])).toHaveLength(1);
   });
-  it('colocates a primary with its secondaries and takes the primary group', () => {
-    // an unlinked-upstream, undeclared pairing: the catalogue path, which orders primary-first
+  it('resolves a linked family nobody declared as singles, each under its own name and group', () => {
+    // Upstream links tests for its own charts; only a declaration groups them here. The primary's
+    // chart caption names none of the three.
     const e = metricEntries([
-      labTest({ id: 60, slug: 'traction-heel', name: 'Traction heel', groupId: '3', chartLabel: 'Traction', secondaryTestIds: [61] }),
-      labTest({ id: 61, slug: 'traction-forefoot', name: 'Traction forefoot', groupId: null, primaryTestId: 60 }),
-    ])[0]!;
-    expect(e).toMatchObject({ kind: 'colocated', label: 'Traction', groupId: '3' });
-    expect(colocatedOf(e).parts.map((p) => p.key)).toEqual(['traction-heel', 'traction-forefoot']);
-    expect(colocatedOf(e).parts.map((p) => p.zone)).toEqual([null, null]);
-  });
-  it('carries each colocated part\'s exact test status', () => {
-    const e = metricEntries([
-      labTest({ id: 60, slug: 'traction-heel', name: 'Traction heel', chartLabel: 'Traction',
-        secondaryTestIds: [61], methodStatus: 'retired' }),
-      labTest({ id: 61, slug: 'traction-forefoot', name: 'Traction forefoot', primaryTestId: 60 }),
-    ])[0]!;
-    expect(colocatedOf(e).parts.map((p) => [p.key, p.retired])).toEqual([
-      ['traction-heel', true], ['traction-forefoot', false],
+      labTest({ id: 60, slug: 'traction-heel', name: 'Traction heel', units: 'µ', groupId: '3', chartLabel: 'Grip ←→ Slip', secondaryTestIds: [61, 62] }),
+      labTest({ id: 61, slug: 'traction-forefoot', name: 'Traction forefoot', units: '%', groupId: null, primaryTestId: 60 }),
+      labTest({ id: 62, slug: 'traction-wet', name: 'Traction wet', units: 'mm', groupId: '7', primaryTestId: 60, methodStatus: 'retired' }),
+    ]);
+    expect(e).toEqual([
+      { kind: 'single', key: 'traction-heel', label: 'Traction heel', units: 'µ', groupId: '3', retired: false },
+      { kind: 'single', key: 'traction-forefoot', label: 'Traction forefoot', units: '%', groupId: null, retired: false },
+      { kind: 'single', key: 'traction-wet', label: 'Traction wet', units: 'mm', groupId: '7', retired: true },
     ]);
   });
-  it('ignores a secondary that is not in the published catalogue', () => {
-    // real case: forefoot-traction names #61, which was dropped for having no readings
-    const e = metricEntries([labTest({ id: 60, slug: 'forefoot-traction', name: 'Forefoot traction', secondaryTestIds: [61] })])[0]!;
-    expect(e.kind).toBe('single');
-  });
-  it('keeps the present secondaries when only some are missing', () => {
+  it('carries each declared part\'s exact test status', () => {
     const e = metricEntries([
-      labTest({ id: 65, slug: 'er-heel', name: 'ER heel', chartLabel: 'ER', secondaryTestIds: [66, 999] }),
-      labTest({ id: 66, slug: 'er-fore', name: 'ER fore', primaryTestId: 65 }),
+      labTest({ id: 6, slug: 'heel-stack', name: 'Heel stack', methodStatus: 'retired' }),
+      labTest({ id: 5, slug: 'forefoot-stack', name: 'Forefoot stack' }),
     ])[0]!;
-    expect((e as Extract<typeof e, { kind: 'colocated' }>).parts).toHaveLength(2);
+    expect(colocatedOf(e).parts.map((p) => [p.key, p.retired])).toEqual([
+      ['forefoot-stack', false], ['heel-stack', true],
+    ]);
   });
   it('degrades a dangling updateId to a single rather than throwing', () => {
     expect(metricEntries([labTest({ id: 11, slug: 'midsole-softness', name: 'Midsole softness', updateId: 999 })])[0]!.kind)
@@ -198,15 +189,6 @@ describe('metricEntries', () => {
     ]);
     expect(e).toHaveLength(1);
     expect(e[0]).toMatchObject({ kind: 'pair', current: { key: 'midsole-softness-22' } });
-  });
-  it('resolves a colocated entry reached from the secondary first', () => {
-    const e = metricEntries([
-      labTest({ id: 66, slug: 'er-fore', name: 'ER fore', primaryTestId: 65 }),
-      labTest({ id: 65, slug: 'er-heel', name: 'ER heel', chartLabel: 'ER', secondaryTestIds: [66] }),
-    ]);
-    expect(e).toHaveLength(1);
-    expect((e[0] as Extract<(typeof e)[number], { kind: 'colocated' }>).parts.map((p) => p.key))
-      .toEqual(['er-heel', 'er-fore']);
   });
   it('emits one colocated entry per declared pair, forefoot first, under the declared label', () => {
     const e = metricEntries([
@@ -263,7 +245,9 @@ describe('metricEntries', () => {
     expect(new Set(keys).size).toBe(keys.length);
     expect(keys).toHaveLength(5);
   });
-  it('keeps supersession authoritative when current tests are also colocated', () => {
+  it('resolves supersession pairs and their upstream-linked neighbours independently', () => {
+    // The shape of the published softness family: a current method linked to a cold reading and to
+    // another pair's current half.
     const entries = metricEntries([
       labTest({ id: 11, slug: 'softness', name: 'Softness', updateId: 70 }),
       labTest({ id: 13, slug: 'cold-difference', name: 'Cold difference', primaryTestId: 70 }),
@@ -327,7 +311,9 @@ describe('zone pairs', () => {
 });
 
 /**
- * The declaration is authoritative but must *agree* with the catalogue rather than avoid it.
+ * The declaration must name tests the catalogue still publishes, and resolve as one entry with
+ * both ends. How upstream links its own tests is not asserted: nothing here reads the links, so
+ * their drift changes nothing on screen (docs/app.md §Columns and sorting).
  * A test rather than a runtime throw: `metricEntries` is called on partial catalogues throughout
  * the suite, so a throwing validator would take down the app and most of its tests. Read from disk because
  * `app/tsconfig.json` covers only `src`, `../shared` and `scripts` and leaves `resolveJsonModule`
@@ -350,20 +336,6 @@ describe('declared zone pairs against the published catalogue', () => {
       }
     }
   });
-  it('agrees with every catalogue link a declared pair carries', () => {
-    for (const pair of ZONE_PAIRS) {
-      const forefoot = bySlug.get(pair.forefoot)!;
-      const heel = bySlug.get(pair.heel)!;
-      // Where upstream links the pair it must link these two and nothing else. Which half it calls
-      // the primary is not asserted: upstream has flipped it under an unchanged pair, and the
-      // declaration settles order, label and zone without reading it.
-      for (const [half, other] of [[heel, forefoot], [forefoot, heel]] as const) {
-        expect(half.secondaryTestIds.filter((id) => id !== other.id), `${half.name} links`).toEqual([]);
-        expect([null, other.id], `${half.name} primary`).toContain(half.primaryTestId);
-      }
-      expect(heel.primaryTestId !== null && forefoot.primaryTestId !== null, `${pair.label} has two primaries`).toBe(false);
-    }
-  });
   it('resolves every declared pair into one entry with both halves, forefoot first', () => {
     const entries = metricEntries(tests);
     for (const pair of ZONE_PAIRS) {
@@ -372,6 +344,12 @@ describe('declared zone pairs against the published catalogue', () => {
       const parts = colocatedOf(found[0]!).parts;
       expect(parts.map((p) => p.key)).toEqual([pair.forefoot, pair.heel]);
     }
+  });
+  it('groups nothing but the declared pairs, each under its declared label with a zone on both parts', () => {
+    const grouped = metricEntries(tests).filter((e) => e.kind === 'colocated').map(colocatedOf);
+    expect(grouped.map((e) => e.label)).toEqual(expect.arrayContaining(ZONE_PAIRS.map((p) => p.label)));
+    expect(grouped).toHaveLength(ZONE_PAIRS.length);
+    for (const e of grouped) expect(e.parts.map((p) => p.zone), e.label).toEqual(['forefoot', 'heel']);
   });
   it('gives every resolved colocated family one method status', () => {
     for (const entry of metricEntries(tests)) {
