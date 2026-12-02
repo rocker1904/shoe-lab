@@ -1,6 +1,6 @@
 # Declared pairs only
 
-status: approved, in delivery
+status: delivered-and-frozen
 
 ## Purpose and scope
 
