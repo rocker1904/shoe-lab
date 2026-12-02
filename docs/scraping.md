@@ -390,14 +390,15 @@ resolved method status beside them:
   chain is for is saying which column is the current method and pairing the two
   in the UI.
 - **`primaryTestId` / `secondaryTestIds`** — readings RunRepeat colocates in
-  one chart: heel/forefoot measurements and a multi-reading softness family.
-  This relationship is independent of supersession, so one test can belong to
-  both. Secondary ids preserve source order but keep only distinct positive
-  integers and never name their own test. The app does **not** group by these
+  one chart, such as heel/forefoot measurements or a multi-reading softness
+  family. This relationship is independent of supersession, so one test can
+  belong to both. Secondary ids preserve source order but keep only distinct
+  positive integers and never name their own test. The app does **not** group by these
   links; it groups only the heel/forefoot pairs it declares
   (docs/app.md §Columns and sorting).
-- **`chartLabel`** — the shared caption for such a chart ("Shock absorption",
-  or an axis caption such as "Soft ←→ Firm"), which the app does not display.
+- **`chartLabel`** — a caption for the chart a test is drawn in ("Shock
+  absorption", or an axis caption such as "Soft ←→ Firm"), blank on most tests
+  and not necessarily shared across one family; the app does not display it.
   It does **not** disambiguate a supersession: both generations of a pair carry
   the same label, or none.
 - **`isNew` is unreliable and must not be read as "current method".** Tests 59

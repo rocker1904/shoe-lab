@@ -219,8 +219,11 @@ declared heel/forefoot pairs (docs/app.md §Columns and sorting) against the
 committed `data/shoes.json`, so an upstream **rename** of one of those eight
 tests, or one stopping being numeric, turns the refresh-dispatched CI red
 before deploy. Fix the declaration to match the new catalogue; do not delete
-the assertion. How upstream links its tests is not asserted: the app does not
-read the links, so relinking changes nothing on screen.
+the assertion. `lineage.test.ts` does not assert how upstream links its tests:
+the app does not read the links, so relinking changes nothing on screen. The
+scraper still rejects a link that is not reciprocal
+(docs/scraping.md §Validation gates), so a one-sided relink fails the refresh
+rather than CI.
 
 `direction.test.ts` is the second such guard, over
 `app/src/lib/direction.ts` (docs/app.md §Theming). It reads the **full**

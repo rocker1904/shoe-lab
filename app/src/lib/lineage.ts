@@ -56,10 +56,10 @@ export const ZONES: readonly Zone[] = ['heel', 'forefoot'];
 
 /**
  * Heel/forefoot pairs and the zone of each half — the only tests the app groups. The catalogue
- * carries no notion of zone, and the families it links for its own charts are not this: they mix
- * units, change under an unchanged pair, and take a chart caption for a heading
- * (docs/app.md §Columns and sorting). That both halves still name published numeric tests is
- * asserted by `lineage.test.ts` rather than thrown at runtime — `metricEntries` is called on
+ * carries no notion of zone, and the families it links for its own charts are not this: a family
+ * can mix units and coverage, re-point under an unchanged pair, and carry an axis caption that names
+ * none of its tests (docs/app.md §Columns and sorting). That both halves still name published
+ * numeric tests is asserted by `lineage.test.ts` rather than thrown at runtime — `metricEntries` is called on
  * partial catalogues throughout the suite, including single-half cases it must degrade rather
  * than reject, so a throwing validator would take down the app and most of its tests.
  */

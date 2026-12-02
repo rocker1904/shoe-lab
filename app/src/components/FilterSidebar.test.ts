@@ -490,8 +490,9 @@ describe('FilterSidebar filter set management', () => {
 
   it('renders a listed member of a linked, undeclared family as one metric of its own', () => {
     // A primary and a sparse secondary drawn in one upstream chart, under an axis caption that names
-    // neither — the published softness family reduced to its two defects: a caption for a heading
-    // and a sibling range nobody asked for (docs/app.md §Columns and sorting).
+    // neither — the published softness family reduced to its three defects: a caption for a
+    // heading, a sibling range nobody asked for, and one coverage figure for both
+    // (docs/app.md §Columns and sorting).
     const tests = [...TESTS,
       labTest({ id: 90, slug: 'softness-in-cold', name: 'Softness in cold', units: '%', chartLabel: 'Soft ←→ Firm', secondaryTestIds: [91] }),
       labTest({ id: 91, slug: 'foam-in-cold', name: 'Foam in cold', units: '%', primaryTestId: 90 }),

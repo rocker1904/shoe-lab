@@ -502,7 +502,7 @@ key and fact on the same selected generation.
 
 **The visible affordance is one small `?` beside the metric name.** The sidebar
 puts one beside each explained heading, not beside each bound: a heel/forefoot
-family shares its method, while a superseded metric follows the generation its
+pair shares its method, while a superseded metric follows the generation its
 radio group currently shows. In Add filter, the add action and help action are
 sibling buttons in that keyboard order. The add button still covers the whole
 visual row behind its label, direction, coverage bar and percentage; only the
@@ -1179,9 +1179,9 @@ forefoot number, and merging them would destroy the distinction.
 
 **Only a declared pair groups.** The catalogue also links tests it draws in one
 chart (`primaryTestId` / `secondaryTestIds`, docs/scraping.md §Test lineage),
-and `metricEntries` does not read those links. A pair is one test run read at
-two ends of a shoe, which is what lets it render both ranges always under one
-coverage figure (§Coverage). Upstream's chart families are not that: the
+and `metricEntries` does not read those links. A heel/forefoot pair is one test
+run read at two ends of a shoe, which is what lets it render both ranges always
+under one coverage figure (§Coverage). Upstream's chart families are not that: the
 softness family links a current method to its cold-weather differences and to
 another foam's method, under the axis caption "Soft ←→ Firm". Grouped, it
 would put a heading over tests that caption does not name, a range nobody
@@ -1210,8 +1210,8 @@ must degrade rather than reject — and a throwing validator
 would take the app down with them. When that assertion fires, read
 docs/operations.md §Contract-drift runbook.
 
-A pair offers exactly one generation — the effective one, current by default.
-The sidebar and Columns use the same resolver as URL normalisation, so a lone
+A superseded pair offers exactly one generation — the effective one, current
+by default. The sidebar and Columns use the same resolver as URL normalisation, so a lone
 retired row, range or column presents retired on both surfaces and opposing
 keys cannot remain active behind an offer for the other method. The click path
 enforces that: choosing a generation drops the sibling's range and its column
