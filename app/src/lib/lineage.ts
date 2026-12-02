@@ -169,8 +169,8 @@ const isRetired = (test: LabTest): boolean => test.methodStatus === 'retired';
 /**
  * Resolves the catalogue into the entries the UI offers: every numeric test appears in exactly
  * one, and a supersession or a declared heel/forefoot split collapses into a single choosable row.
- * Upstream's `primaryTestId`/`secondaryTestIds` links are not read. Non-numeric tests are dropped —
- * they cannot be ranged (docs/app.md §Filters).
+ * Upstream's chart links are not read. Non-numeric tests are dropped — they cannot be ranged
+ * (docs/app.md §Filters).
  */
 export function metricEntries(tests: LabTest[]): ResolvedMetric[] {
   const numeric = tests.filter((t) => NUMERIC_TEST_TYPES.has(t.type));

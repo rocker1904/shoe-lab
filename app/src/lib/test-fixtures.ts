@@ -17,7 +17,8 @@ export function labTest(over: Partial<LabTest> & Pick<LabTest, 'id' | 'slug' | '
 export const TESTS: LabTest[] = [
   labTest({ id: 6, slug: 'heel-stack', name: 'Heel stack', units: 'mm', groupId: '3' }),
   // The forefoot halves of two zone pairs, mirroring the real catalogue: stack is unlinked
-  // upstream and energy return is linked (docs/app.md §Columns and sorting).
+  // upstream and energy return is linked, which the app must not read
+  // (docs/scraping.md §Test lineage).
   labTest({ id: 5, slug: 'forefoot-stack', name: 'Forefoot stack', units: 'mm', groupId: '3' }),
   labTest({ id: 24, slug: 'weight', name: 'Weight', units: 'g', groupId: '10' }),
   labTest({ id: 65, slug: 'energy-return-heel', name: 'Energy return (heel)', type: 'percent', groupId: '3', chartLabel: 'Energy return', secondaryTestIds: [66] }),

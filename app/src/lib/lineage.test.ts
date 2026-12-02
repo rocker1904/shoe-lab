@@ -213,7 +213,7 @@ describe('metricEntries', () => {
       labTest({ id: 66, slug: 'energy-return-forefoot', name: 'Energy return forefoot', type: 'percent', primaryTestId: 65 }),
     ]);
     expect(e).toHaveLength(1);
-    // the declaration wins over the catalogue on order and label alike
+    // order and label come from the declaration; the links are not read
     expect(colocatedOf(e[0]!).parts.map((p) => p.key)).toEqual(['energy-return-forefoot', 'energy-return-heel']);
     expect(e[0]!.label).toBe('Energy return');
   });
@@ -246,14 +246,17 @@ describe('metricEntries', () => {
     expect(keys).toHaveLength(5);
   });
   it('resolves supersession pairs and their upstream-linked neighbours independently', () => {
-    // The shape of the published softness family: a current method linked to a cold reading and to
-    // another pair's current half.
+    // The shape of the published softness family ("Soft ←→ Firm"): a current method linked to two
+    // cold readings and to another pair's current half. Grouped by its links, the two cold
+    // readings became one block under the caption.
     const entries = metricEntries([
       labTest({ id: 11, slug: 'softness', name: 'Softness', updateId: 70 }),
       labTest({ id: 13, slug: 'cold-difference', name: 'Cold difference', primaryTestId: 70 }),
+      labTest({ id: 81, slug: 'secondary-cold', name: 'Secondary cold', primaryTestId: 70 }),
       labTest({ id: 48, slug: 'secondary-softness', name: 'Secondary softness', updateId: 72 }),
       labTest({
-        id: 70, slug: 'softness-22', name: 'Softness', previousId: 11, secondaryTestIds: [13, 72],
+        id: 70, slug: 'softness-22', name: 'Softness', previousId: 11, chartLabel: 'Soft ←→ Firm',
+        secondaryTestIds: [13, 72, 81],
       }),
       labTest({
         id: 72, slug: 'secondary-softness-22', name: 'Secondary softness', previousId: 48,
@@ -269,6 +272,7 @@ describe('metricEntries', () => {
       .toEqual([
         ['pair', 'softness-22', 'softness'],
         ['single', 'cold-difference'],
+        ['single', 'secondary-cold'],
         ['pair', 'secondary-softness-22', 'secondary-softness'],
       ]);
   });
