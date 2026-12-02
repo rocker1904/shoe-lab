@@ -137,15 +137,19 @@ describe('ColumnPicker metric entries', () => {
     expect(screen.getByRole('checkbox', { name: 'Retired category (retired)' })).toBeInTheDocument();
   });
   it('files an ungrouped forefoot half under its heel half\'s group and keeps it separately selectable', async () => {
-    // the fixture's forefoot energy return carries no group, as upstream publishes it
+    // Upstream files `shock-absorption-forefoot` under no group, and so does the fixture.
     const tests = TESTS;
-    expect(tests.find((t) => t.slug === 'energy-return-forefoot')!.groupId).toBeNull();
+    expect(tests.find((t) => t.slug === 'shock-absorption-forefoot')!.groupId).toBeNull();
     const onchange = vi.fn();
     render(ColumnPicker, { props: { ...base, tests, idx: indexTests(tests), columns: [], onchange } });
-    const cushioning = screen.getByText('Cushioning').parentElement!;
-    expect(cushioning.textContent).toContain('Energy return forefoot');
-    await fireEvent.click(screen.getByRole('checkbox', { name: /Energy return forefoot/ }));
-    expect(onchange).toHaveBeenLastCalledWith(['energy-return-forefoot']);
+    const checkbox = screen.getByRole('checkbox', { name: /Shock absorption forefoot/ });
+    // The group headings are siblings of the rows they head, so the nearest one above the row is
+    // the group it is filed under.
+    let heading = checkbox.closest('label')!.previousElementSibling;
+    while (heading && heading.tagName !== 'H4') heading = heading.previousElementSibling;
+    expect(heading?.textContent).toBe('Cushioning');
+    await fireEvent.click(checkbox);
+    expect(onchange).toHaveBeenLastCalledWith(['shock-absorption-forefoot']);
   });
   it('names each uniformly retired colocated part with its own coverage and sole focus stop', async () => {
     const tests = TESTS.map((test) => test.id === 65 || test.id === 66

@@ -248,7 +248,7 @@ describe('metricEntries', () => {
   it('resolves supersession pairs and their upstream-linked neighbours independently', () => {
     // The shape of the published softness family ("Soft ←→ Firm"): a current method linked to two
     // cold readings and to another pair's current half. Grouped by its links, the two cold
-    // readings became one block under the caption.
+    // readings would become one block under the caption.
     const entries = metricEntries([
       labTest({ id: 11, slug: 'softness', name: 'Softness', updateId: 70 }),
       labTest({ id: 13, slug: 'cold-difference', name: 'Cold difference', primaryTestId: 70 }),

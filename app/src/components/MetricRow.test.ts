@@ -150,8 +150,9 @@ describe('MetricRow pair', () => {
     expect(names[1]).toBeTruthy();
     expect(names[0]).not.toBe(names[1]);
   });
-  // Two or more numbers per section have nowhere to go on a single heading line, so a pair keeps
-  // a figure per generation and a colocated metric one per part.
+  // Two generations' figures have nowhere to go on a single heading line, so a superseded pair
+  // keeps one per generation. A zone pair takes one on its heading: both halves are read in one
+  // test run (docs/app.md §Coverage).
   it('shows each generation its own coverage', () => {
     setup(pair, {
       chosen: 'midsole-softness-22',
@@ -190,8 +191,8 @@ describe('MetricRow direction', () => {
     setup(lower);
     expect(screen.getByRole('heading', { name: /Outsole durability/ })).toHaveAccessibleName('Outsole durability (mm)');
   });
-  // Both halves of a declared pair are read in one test run and share a direction, so the mark
-  // belongs to the metric rather than to whichever half is chosen.
+  // A superseded pair reads its mark from the generation on screen, so a view switched to the
+  // retired half is marked by the key it is showing.
   it('takes a pair mark from the chosen generation', () => {
     setup(pair, { chosen: 'midsole-softness-22' });
     expect(screen.getByRole('heading').textContent).not.toMatch(/[↑↓]/);

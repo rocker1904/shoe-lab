@@ -36,8 +36,8 @@
 
   interface Offer { key: string; label: string; retired: boolean }
   const unpairedLabel = (label: string, retired: boolean) => retired ? `${label} (retired)` : label;
-  // A pair offers whichever generation is chosen and never both; a zone pair offers both halves,
-  // which is what keeps them independently sortable (docs/app.md §Columns and sorting).
+  // A superseded pair offers whichever generation is chosen and never both; a zone pair offers
+  // both halves, which is what keeps them independently sortable (docs/app.md §Columns and sorting).
   const offersOf = (e: ResolvedMetric): Offer[] => {
     if (e.kind === 'single') {
       return [{ key: e.key, label: unpairedLabel(e.label, e.retired), retired: e.retired }];

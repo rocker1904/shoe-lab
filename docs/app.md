@@ -1172,10 +1172,10 @@ rather than the raw catalogue, so a superseded pair is one entry and a
 heel/forefoot split is one entry. The picker groups by the dataset's test
 groups, with the tests carrying no `groupId` collected under **Other** — that
 gap is upstream's shape, not a bug here (docs/scraping.md §Data quirks). A
-heel/forefoot pair takes its **heel** half's group, which is what moves a
-forefoot half upstream files under no group beside its heel counterpart. Both
-halves stay separately checkable and separately sortable: a forefoot striker
-wants the forefoot number, and merging them would destroy the distinction.
+heel/forefoot pair takes its **heel** half's group, so a forefoot half upstream
+files under no group still sits beside its heel half. Both halves stay
+separately checkable and separately sortable: a forefoot striker wants the
+forefoot number, and merging them would destroy the distinction.
 
 **Only a declared pair groups.** The catalogue also links tests it draws in one
 chart (`primaryTestId` / `secondaryTestIds`, docs/scraping.md §Test lineage),
@@ -1197,16 +1197,16 @@ notion of zone. The declaration names the heading, orders the halves
 forefoot-first, and puts `zone` on each part. `parts[].label` stays the full
 test name, so the column picker can still tell "Forefoot stack" from "Heel
 stack". Pairs are never inferred from a slug, a name pattern or upstream's
-links — `heel-padding-durability` has no
-forefoot counterpart, `forefoot-traction`'s secondary is unpublished, and an
-upstream rename would silently regroup the sidebar. A new heel/forefoot pair
-upstream therefore appears as two singles until it is declared.
+links — `heel-padding-durability` has no forefoot counterpart,
+`forefoot-traction`'s secondary is unpublished, and an upstream rename would
+silently regroup the sidebar. A new heel/forefoot pair upstream therefore
+appears as two singles until it is declared.
 
 That both halves of every pair name a published numeric test, and resolve as
 one entry, is asserted by `lineage.test.ts`, **not** thrown at runtime: a pair
-whose slugs are absent is skipped silently, because
-`metricEntries` is called on partial catalogues throughout the suite — including
-single-half cases it must degrade rather than reject — and a throwing validator
+whose slugs are absent is skipped silently, because `metricEntries` is called
+on partial catalogues throughout the suite — including single-half cases it
+must degrade rather than reject — and a throwing validator
 would take the app down with them. When that assertion fires, read
 docs/operations.md §Contract-drift runbook.
 
