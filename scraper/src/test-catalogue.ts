@@ -51,8 +51,9 @@ export function extractTestCatalogue(pageData: Record<string, any>, seedSlug: st
         type: String(t.type) as TestType,
         units: String(t.units ?? ''),
         groupId: groupOfTest[String(Number(t.id))] ?? null,
-        // The shared family name for a heel/forefoot pair ("Shock absorption"), blank on most
-        // tests. It does not disambiguate a supersession — both generations carry the same one.
+        // A caption for the chart a test is drawn in ("Shock absorption", "Soft ←→ Firm"), blank
+        // on most tests. It does not disambiguate a supersession — both generations carry the
+        // same one.
         chartLabel: t.chart_label ? String(t.chart_label) : null,
         isNew: t.is_new === true,
         previousId: numOrNull(t.previous_id),
