@@ -12,7 +12,7 @@
     "10": "Weight",
     "11": "Price"
   },
-  "scrapedAt": "2026-12-01T18:35:07.669Z",
+  "scrapedAt": "2026-12-07T18:49:42.954Z",
   "seedSlug": "saucony-endorphin-azura",
   "tests": [
     {
@@ -1166,7 +1166,7 @@
     },
     {
       "chartLabel": null,
-      "groupId": null,
+      "groupId": "5",
       "id": 83,
       "isNew": true,
       "methodStatus": null,

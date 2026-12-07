@@ -1025,6 +1025,94 @@
       "whoShouldBuy": "<p>Despite its limited early release, we managed to buy a pair of the Adizero EVO SL, and after dissecting it and testing every detail, we recommend it for:</p>\n<ul>\n<li>Beginners wanting a do-it-all shoe for training and racing that offers reliable performance at an unbeatable price.</li>\n<li>Anyone seeking a speedy, durable and fun training partner.</li>\n<li>Runners who dislike carbon plates but crave world-class performance and grip.</li>\n<li>Those searching for a versatile shoe with premium foam without breaking the bank.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>The EVO SL impressed us in many ways, but we think it’s not the best choice for runners with stability concerns. Its narrow midsole and lack of support make it unsuitable for those needing even mild support. In our view, a better alternative would be the <a href=\"https://runrepeat.com/uk/asics-superblast-2\" rel=\"noopener\" target=\"_blank\">ASICS Superblast 2</a>, which offers a more stable platform and an improved upper—addressing one of the EVO SL’s weakest points.</p>\n\n    \n    \n\n<p>Additionally, we know this shoe won’t satisfy runners seeking the sensation of a plate. The EVO SL is designed for a more natural ride. For those desiring a plated trainer, we recommend the <a href=\"https://runrepeat.com/uk/puma-deviate-nitro-3\" rel=\"noopener\" target=\"_blank\">PUMA Deviate Nitro 3</a> or the <a href=\"https://runrepeat.com/uk/saucony-endorphin-speed-4\" rel=\"noopener\" target=\"_blank\">Saucony Endorphin Speed 4</a>.</p>\n<p></p>\n<p>Finally, the limited early release by adidas might make it impossible to spend your money on this shoe. If it’s unavailable but you’re seeking a similar experience, we believe the <a href=\"https://runrepeat.com/uk/new-balance-fuelcell-rebel-v4\" rel=\"noopener\" target=\"_blank\">New Balance FuelCell Rebel v4</a> or the <a href=\"https://runrepeat.com/uk/nike-pegasus-plus\" rel=\"noopener\" target=\"_blank\">Nike Pegasus Plus</a> offer the closest running feel to the EVO SL, both being widely available worldwide.</p>"
     },
+    "adidas-adizero-evo-sl-2": {
+      "brand": "adidas",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Upper lacks airflow and wears quickly",
+        "Narrow heel limits support",
+        "Less lively and agile than the original",
+        "We can't understand why it's not available in wide"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "daily-running",
+            "text": "Daily running"
+          },
+          {
+            "slug": "tempo",
+            "text": "Tempo"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "heel-strike",
+            "text": "Heel strike"
+          },
+          {
+            "slug": "forefoot-strike",
+            "text": "Forefoot/Midfoot strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Cushioned",
+        "Removable insole",
+        "Rocker"
+      ],
+      "hasPlateSection": true,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41450/adidas-adizero-evo-sl-2-26108368-720.jpg",
+      "intro": "The EVO SL 2 retains its iconic looks, but adidas changed far more than meets the eye. We liked how adidas preserved the shoe's outstanding performance and versatility while addressing three major complaints: stability, tongue design, and outsole traction. However, we also felt that some of the original's fun-filled character had faded. In our opinion, the EVO SL 2 is a successful evolution and a more complete running shoe, but not necessarily an upgrade that every fan of the original will celebrate.",
+      "latestVersion": null,
+      "msrpGbp": 150,
+      "name": "adidas Adizero EVO SL 2",
+      "pageValues": {
+        "39": "both-sides-semi",
+        "40": "none",
+        "41": true,
+        "45": false
+      },
+      "preciseReleaseDate": true,
+      "previousVersion": {
+        "name": "adidas Adizero EVO SL",
+        "slug": "adidas-adizero-evo-sl"
+      },
+      "productId": 41450,
+      "pros": [
+        "Super-trainer performance at daily-trainer price",
+        "Works for daily miles and tempo runs",
+        "Keeps the original's attractive price",
+        "Stronger road grip than version 1",
+        "Better support under the arch",
+        "Handles long runs with ease",
+        "Softer foam feels more forgiving",
+        "Lighter than before!",
+        "Excellent outsole durability",
+        "Gusseted tongue and better laces",
+        "And yes, it still looks great with jeans!"
+      ],
+      "releasedAt": "2026-12-01",
+      "runrepeatUrl": "https://runrepeat.com/uk/adidas-adizero-evo-sl-2",
+      "score": 91,
+      "scrapedAt": "2026-12-07T18:50:54.536Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
+    },
     "adidas-adizero-evo-sl-atr": {
       "brand": "adidas",
       "categorySlug": "running-shoes",
@@ -11960,6 +12048,81 @@
       "whoShouldBuy": "<p>In our opinion, the Novablast 6 is an excellent choice for runners who:</p>\n<ul>\n<li>Land on the midfoot or forefoot and want a versatile shoe that can handle both easy runs and faster workouts without a premium price tag.</li>\n<li>Felt that the Novablast 5 was too bulky and are looking for a more agile ride.</li>\n<li>Want plenty of cushioning and comfort but don't want the extra weight or cost of a premium max-cushioned trainer.</li>\n<li>Are new to running and need one dependable shoe that performs well across a wide range of workouts.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>For runners who loved the stable feel of the previous two Novablast generations, version 6 may not be the ideal choice. Instead, we think the <a href=\"https://runrepeat.com/uk/saucony-endorphin-azura\" rel=\"noopener\" target=\"_blank\">Saucony Endorphin Azura</a> is a better fit, delivering outstanding energy return with a more stable ride at a similar price.</p>\n\n    \n    \n\n<p>We also believe that heel strikers won't benefit as much from this update, as ASICS clearly shifted the design toward midfoot and forefoot runners. Instead, the <a href=\"https://runrepeat.com/uk/adidas-adizero-evo-sl\" rel=\"noopener\" target=\"_blank\">adidas Adizero EVO SL</a> and the <a href=\"https://runrepeat.com/uk/saucony-ride-19\" rel=\"noopener\" target=\"_blank\">Saucony Ride 19</a> are stronger alternatives for this group.</p>\n<p></p>"
     },
+    "asics-novablast-6-gtx": {
+      "brand": "ASICS",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Considerably heavier than the regular version",
+        "Low toebox height",
+        "Notable price hike"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "daily-running",
+            "text": "Daily running"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "forefoot-strike",
+            "text": "Forefoot/Midfoot strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Cushioned",
+        "Removable insole",
+        "Rocker"
+      ],
+      "hasPlateSection": false,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41467/asics-novablast-6-gtx-26108705-720.jpg",
+      "intro": "Given the incredible popularity of the Novablast series, a GORE-TEX version felt almost inevitable, and it's finally here. Our lab tests confirmed that ASICS followed the expected formula, pairing a waterproof upper with a redesigned outsole that delivers improved wet-weather grip. However, these upgrades come with a substantial weight penalty and a higher price tag, two compromises that may disappoint longtime Novablast fans.",
+      "latestVersion": null,
+      "msrpGbp": 175,
+      "name": "ASICS Novablast 6 GTX",
+      "pageValues": {
+        "39": "both-sides-semi",
+        "40": "none",
+        "41": true,
+        "45": false
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": null,
+      "productId": 41467,
+      "pros": [
+        "Extra-thick, winter-ready outsole",
+        "Lively forefoot rebound",
+        "Midsole remains consistent in cold",
+        "Excellent grip in wet conditions",
+        "Moderate drop suits different foot strikes",
+        "Broad heel platform enhances support",
+        "Secure midfoot hold",
+        "Added comfort compared to regular Novablast",
+        "Good durability",
+        "High shock absorption from heel to toe"
+      ],
+      "releasedAt": null,
+      "runrepeatUrl": "https://runrepeat.com/uk/asics-novablast-6-gtx",
+      "score": 86,
+      "scrapedAt": "2026-12-07T18:50:55.470Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
+    },
     "asics-s-4-yogiri": {
       "brand": "ASICS",
       "categorySlug": "running-shoes",
@@ -13049,6 +13212,92 @@
       "scrapedAt": "2026-07-26T21:57:51.062Z",
       "whoShouldBuy": "<p>We think the Brooks Beast GTS 24 is an outstanding choice for:</p>\n<ul>\n<li>Overpronating runners who need a durable, support-focused daily trainer for easy miles.</li>\n<li>Heel strikers seeking a reliable workhorse with a long-lasting outsole.</li>\n<li>Those looking for a stable shoe that doubles as a comfortable walking sneaker and don’t plan on running faster paces in it.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>The Beast GTS 24 is a polarising shoe, packing some impressive features but also a few notable drawbacks. With a steep 12.7-mm heel-to-toe drop and a narrow forefoot area, we believe it’s not the ideal choice for forefoot or midfoot strikers. For those runners, options like the <a href=\"https://runrepeat.com/uk/hoka-arahi-7\" rel=\"noopener\" target=\"_blank\">HOKA Arahi 7</a> or <a href=\"https://runrepeat.com/uk/altra-experience-form\" rel=\"noopener\" target=\"_blank\">Altra Experience Form</a> could be a more natural fit.</p>\n\n    \n    \n\n<p>We’re also convinced that the shoe’s hefty weight and firm midsole may deter runners seeking a softer experience. Fortunately, alternatives like the <a href=\"https://runrepeat.com/uk/asics-gel-kayano-31\" rel=\"noopener\" target=\"_blank\">ASICS Gel Kayano 31</a>, with a more cushioned feel, or the lightweight <a href=\"https://runrepeat.com/uk/saucony-guide-17\" rel=\"noopener\" target=\"_blank\">Saucony Guide 17</a> could meet those needs better.</p>\n<p></p>"
+    },
+    "brooks-beast-gts-26": {
+      "brand": "Brooks",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Extremely heavy for a modern shoe",
+        "Low breathability",
+        "Below average shock absorption",
+        "Price increase"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "stability",
+            "text": "Stability"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "daily-running",
+            "text": "Daily running"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "heel-strike",
+            "text": "Heel strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          },
+          {
+            "slug": "wide",
+            "text": "Wide"
+          },
+          {
+            "slug": "extra-wide",
+            "text": "X-Wide"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Cushioned",
+        "Removable insole"
+      ],
+      "hasPlateSection": false,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41295/brooks-beast-gts-26-26108473-720.jpg",
+      "intro": "We can't blame Brooks for sticking to the tried-and-tested formula of the Beast GTS 26. Our lab tests confirmed that its core strengths remain intact, with exceptional outsole durability, top-tier stability, and a high drop that caters to extreme heel strikers. We also welcomed the long-awaited improvement in traction and found it to be a solid walking shoe. However, the familiar deal-breakers are still here: it feels slow, clunky and extremely heavy. Add the increased price tag to the equation, and it's clear that this Beast is a niche shoe for those who put support above everything else.",
+      "latestVersion": null,
+      "msrpGbp": 170,
+      "name": "Brooks Beast GTS 26",
+      "pageValues": {
+        "39": "one-side-semi",
+        "40": "finger-loop",
+        "41": true,
+        "45": false
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": {
+        "name": "Brooks Beast GTS 24",
+        "slug": "brooks-beast-gts-24"
+      },
+      "productId": 41295,
+      "pros": [
+        "Exceptional stability",
+        "World-class outsole durability",
+        "Massively improved grip",
+        "Removable insole accommodates custom orthotics",
+        "High drop caters nicely to heel strikers",
+        "Supportive midfoot platform",
+        "Great walking shoe",
+        "Broad heel base for secure landings",
+        "More room above toes than average",
+        "Comfortable heel and tongue areas"
+      ],
+      "releasedAt": "2026-04-01",
+      "runrepeatUrl": "https://runrepeat.com/uk/brooks-beast-gts-26",
+      "score": 75,
+      "scrapedAt": "2026-12-07T18:50:56.687Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
     },
     "brooks-ghost-14": {
       "brand": "Brooks",
@@ -14837,6 +15086,90 @@
       "scrapedAt": "2026-07-26T21:58:10.383Z",
       "whoShouldBuy": "<p>We tested the Brooks Glycerin Max 2 and found it ideal for:</p>\n<ul>\n<li>Runners seeking maximum cushioning for relaxed daily miles.</li>\n<li>Heavier runners wanting huge foam and premium upper comfort.</li>\n<li>Heel strikers needing extra stability in a max-stack shoe.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>We think the Glycerin Max 2 may disappoint runners searching for a lighter and more versatile max-cushion trainer. In our lab tests and outdoor runs, the shoe felt noticeably bulky, and we believe alternatives like the <a href=\"https://runrepeat.com/uk/nike-vomero-plus\" rel=\"noopener\" target=\"_blank\">Nike Vomero Plus</a> or <a href=\"https://runrepeat.com/uk/asics-novablast-5\" rel=\"noopener\" target=\"_blank\">ASICS Novablast 5</a> offer a more smooth and agile experience while keeping a highly-cushioned ride.</p>\n\n    \n    \n\n<p>We also found that the DNA Tuned foam lacks the lively bounce many runners expect at this premium price point. Shoes like the <a href=\"https://runrepeat.com/uk/asics-superblast-3\" rel=\"noopener\" target=\"_blank\">ASICS Superblast 3</a> or the <a href=\"https://runrepeat.com/uk/adidas-hyperboost-edge\" rel=\"noopener\" target=\"_blank\">adidas Hyperboost Edge</a> deliver a far more energetic and fast-feeling ride, especially when the pace starts increasing.</p>\n<p></p>"
+    },
+    "brooks-glycerin-max-3": {
+      "brand": "Brooks",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Disappointing energy return for the price",
+        "Still a very heavy shoe",
+        "Not for wide feet",
+        "Tongue still lacks any side gussets"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "daily-running",
+            "text": "Daily running"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "heel-strike",
+            "text": "Heel strike"
+          },
+          {
+            "slug": "forefoot-strike",
+            "text": "Forefoot/Midfoot strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Cushioned",
+        "Removable insole",
+        "Rocker"
+      ],
+      "hasPlateSection": false,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41587/brooks-glycerin-max-3-26108704-720.jpg",
+      "intro": "The Brooks Glycerin Max 3 doubles down on comfort rather than performance. We were impressed by the outstanding shock absorption and luxurious upper, which combine to create an incredibly comfortable running experience. However, our lab tests also confirmed that Brooks hasn't addressed the two biggest weaknesses of this series: low energy return and excessive weight. We believe it can be a dream shoe for runners who value comfort above all else, but that's where our recommendation ends.",
+      "latestVersion": null,
+      "msrpGbp": 200,
+      "name": "Brooks Glycerin Max 3",
+      "pageValues": {
+        "39": "none",
+        "40": "extended-heel-collar",
+        "41": true,
+        "45": true
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": {
+        "name": "Brooks Glycerin Max 2",
+        "slug": "brooks-glycerin-max-2"
+      },
+      "productId": 41587,
+      "pros": [
+        "Exceptional impact protection",
+        "Ideal for fans of max-stack shoes",
+        "New foam offers a softer ride",
+        "Premium upper mixes comfort and airflow",
+        "Excellent stability for its size",
+        "Amazing step-in feel",
+        "More flexible than version 2",
+        "Smooth transitions from rocker geometry",
+        "Improved lacing system",
+        "Looks really good",
+        "Improved traction score"
+      ],
+      "releasedAt": null,
+      "runrepeatUrl": "https://runrepeat.com/uk/brooks-glycerin-max-3",
+      "score": 84,
+      "scrapedAt": "2026-12-07T18:50:57.615Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
     },
     "brooks-glycerin-stealthfit-21": {
       "brand": "Brooks",
@@ -27296,6 +27629,85 @@
       "whoShouldBuy": "<p>According to our findings, the Nike Pegasus 42 suits:</p>\n<ul>\n<li>Runners who buy every new Pegasus release. We found this version to be a safe upgrade with a few clear improvements over the previous model.</li>\n<li>Neutral runners looking for a dependable Nike that handles 2 or 3 runs per week without fuss.</li>\n<li>Casual runners who want only one shoe that also works well for everyday wear.</li>\n<li>Heel strikers in search of a high-drop daily trainer.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>We think runners who care about weight may struggle with the Nike Pegasus 42. Its moderate stack does not match its hefty build, and shoes like the <a href=\"https://runrepeat.com/uk/hoka-mach-6\" rel=\"noopener\" target=\"_blank\">HOKA Mach 6</a> or <a href=\"https://runrepeat.com/uk/adidas-supernova-rise-3\" rel=\"noopener\" target=\"_blank\">adidas Supernova Rise 3</a> are much better options in that case.</p>\n\n    \n    \n\n<p>We also believe performance-focused runners should look elsewhere. Energy return stays limited, so if bounce matters, we suggest the <a href=\"https://runrepeat.com/uk/adidas-adizero-evo-sl\" rel=\"noopener\" target=\"_blank\">adidas Adizero EVO SL</a> or spending a bit more for the <a href=\"https://runrepeat.com/uk/nike-pegasus-plus\" rel=\"noopener\" target=\"_blank\">Nike Pegasus Plus</a> to get ZoomX foam instead of ReactX.</p>\n<p></p>"
     },
+    "nike-pegasus-42-gtx": {
+      "brand": "Nike",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Still very heavy for a daily trainer",
+        "Limited impact protection under the forefoot",
+        "Low toebox height leaves little room",
+        "Stiffer forefoot takes more effort to bend"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "daily-running",
+            "text": "Daily running"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "heel-strike",
+            "text": "Heel strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Cushioned",
+        "Removable insole"
+      ],
+      "hasPlateSection": false,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41573/nike-pegasus-42-gtx-26108811-720.jpg",
+      "intro": "The Nike Pegasus 42 GTX arrives with a simple mission: keeping fans of the regular Pegasus warm and dry throughout winter. And in that regard, we believe it delivers exactly what it promises. We were particularly pleased with the long-awaited improvement in outsole grip, which makes this GORE-TEX edition more dependable on wet roads. However, its heavyweight build and limited forefoot cushioning reduce its appeal and versatility. It's certainly not for everyone, but as a waterproof alternative to the regular Peg, it gets the job done.",
+      "latestVersion": null,
+      "msrpGbp": 165,
+      "name": "Nike Pegasus 42 GTX",
+      "pageValues": {
+        "39": "both-sides-semi",
+        "40": "finger-loop",
+        "41": true,
+        "45": true
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": {
+        "name": "Nike Pegasus 41 GTX",
+        "slug": "nike-pegasus-41-gtx"
+      },
+      "productId": 41573,
+      "pros": [
+        "Much better grip on rain-slick pavement",
+        "Waterproof membrane keeps water out",
+        "More forefoot rebound than v41",
+        "Upper stands up to abrasion",
+        "Huge reflective elements for low-light visibility",
+        "Extra eyelet is back where it belongs",
+        "Works as a winter-ready casual shoe too",
+        "New rubber features improved durability",
+        "Full-length, curved Air Zoom unit",
+        "Reasonable price",
+        "Comfortable tongue and collar"
+      ],
+      "releasedAt": "2026-09-20",
+      "runrepeatUrl": "https://runrepeat.com/uk/nike-pegasus-42-gtx",
+      "score": 80,
+      "scrapedAt": "2026-12-07T18:50:58.646Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
+    },
     "nike-pegasus-easyon": {
       "brand": "Nike",
       "categorySlug": "running-shoes",
@@ -29985,6 +30397,86 @@
       "runrepeatUrl": "https://runrepeat.com/uk/nobull-allday-ripstop",
       "score": 75,
       "scrapedAt": "2026-07-26T22:01:00.239Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
+    },
+    "nobull-journey-2": {
+      "brand": "NOBULL",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Feels really heavy",
+        "Narrower fit leaves limited toe room",
+        "Poor energy return",
+        "Less breathable than we expected"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "daily-running",
+            "text": "Daily running"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "heel-strike",
+            "text": "Heel strike"
+          },
+          {
+            "slug": "forefoot-strike",
+            "text": "Forefoot/Midfoot strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Cushioned",
+        "Removable insole",
+        "Rocker"
+      ],
+      "hasPlateSection": false,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41305/nobull-journey-2-26059110-720.jpg",
+      "intro": "The NOBULL Journey 2 feels more like a lifestyle shoe with running capabilities than the other way around. We discovered in the lab that its high weight and lack of bounce make picking up the pace a frustrating experience. However, we really liked its excellent stability and comfortable design, two features that make it appealing for relaxed runs and everyday wear. From our perspective, it's a fashion-forward daily trainer for casual runners who value aesthetics and comfort far more than outright running performance.",
+      "latestVersion": null,
+      "msrpGbp": 150,
+      "name": "NOBULL Journey 2",
+      "pageValues": {
+        "39": "both-sides-semi",
+        "40": "finger-loop",
+        "41": true,
+        "45": true
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": null,
+      "productId": 41305,
+      "pros": [
+        "Plenty of comfort for relaxed miles",
+        "Curved sole promotes smooth transitions",
+        "Looks different from the crowd",
+        "Padded tongue relieves pressure",
+        "Stable platform for everyday runs",
+        "Big, beautiful reflective elements",
+        "Snug forefoot fit suits slimmer feet",
+        "Works well for walking or casual wear",
+        "Toebox holds up against abrasion",
+        "Foam softness changes little in winter"
+      ],
+      "releasedAt": null,
+      "runrepeatUrl": "https://runrepeat.com/uk/nobull-journey-2",
+      "score": 80,
+      "scrapedAt": "2026-12-07T18:50:59.679Z",
       "whoShouldBuy": null,
       "whoShouldNotBuy": null
     },
@@ -41500,7 +41992,9 @@
     "72": "3",
     "74": "5",
     "75": "1",
-    "76": "1",
-    "80": "1"
+    "76": "9",
+    "80": "9",
+    "82": "9",
+    "83": "5"
   }
 }
