@@ -12,7 +12,7 @@
     "10": "Weight",
     "11": "Price"
   },
-  "scrapedAt": "2026-12-07T18:49:42.954Z",
+  "scrapedAt": "2026-12-15T01:01:23.995Z",
   "seedSlug": "saucony-endorphin-azura",
   "tests": [
     {
@@ -1120,7 +1120,7 @@
       "chartLabel": null,
       "groupId": null,
       "id": 80,
-      "isNew": true,
+      "isNew": false,
       "methodStatus": null,
       "name": "Drying potential",
       "options": null,
@@ -1150,7 +1150,7 @@
     },
     {
       "chartLabel": null,
-      "groupId": null,
+      "groupId": "9",
       "id": 82,
       "isNew": true,
       "methodStatus": null,
