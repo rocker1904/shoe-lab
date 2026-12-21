@@ -34669,6 +34669,91 @@
       "whoShouldBuy": "<p>The PUMA Velocity Nitro 5 is a really interesting running shoe for:</p>\n<ul>\n<li>Anyone who wants a responsive, affordable, and fun daily trainer.</li>\n<li>Runners who love PUMA's snug fit and excellent traction.</li>\n<li>Lighter runners who don't need a maximalist shoe and prefer a more agile design.</li>\n<li>Beginners looking for a versatile shoe that's comfortable for both running and everyday life.</li>\n</ul>\n<p></p>",
       "whoShouldNotBuy": "<p>The Velocity Nitro 5 is a fast shoe, but it's no longer at the top of the charts. For runners who want a daily running shoe with state-of-the-art energy return, we recommend two options: the <a href=\"https://runrepeat.com/uk/adidas-adizero-evo-sl\" rel=\"noopener\" target=\"_blank\">adidas Adizero EVO SL</a> or, if you can still find it in stock, the <a href=\"https://runrepeat.com/uk/puma-velocity-nitro-4\" rel=\"noopener\" target=\"_blank\">PUMA Velocity Nitro 4</a>.</p>\n\n    \n    \n\n<p>We also think the snug fit won't work for runners who need a more spacious forefoot. Instead, the <a href=\"https://runrepeat.com/uk/altra-escalante-5\" rel=\"noopener\" target=\"_blank\">Altra Escalante 5</a> is a good alternative if you don't mind a zero-drop shoe, while the <a href=\"https://runrepeat.com/uk/topo-cyclone-3\" rel=\"noopener\" target=\"_blank\">Topo Cyclone 3</a> is an interesting alternative that also packs a foot-shaped toebox.</p>\n<p></p>"
     },
+    "r-a-d-ufo": {
+      "brand": "R.A.D",
+      "categorySlug": "running-shoes",
+      "cons": [
+        "Premium pricing",
+        "Tapered toebox restricts toe splay",
+        "Traction could be better",
+        "Broad platform can feel awkward"
+      ],
+      "discontinued": false,
+      "facts": {
+        "arch-support": [
+          {
+            "slug": "neutral",
+            "text": "Neutral"
+          }
+        ],
+        "pace": [
+          {
+            "slug": "daily-running",
+            "text": "Daily running"
+          },
+          {
+            "slug": "tempo",
+            "text": "Tempo"
+          }
+        ],
+        "strike-pattern": [
+          {
+            "slug": "heel-strike",
+            "text": "Heel strike"
+          },
+          {
+            "slug": "forefoot-strike",
+            "text": "Forefoot/Midfoot strike"
+          }
+        ],
+        "width": [
+          {
+            "slug": "standard",
+            "text": "Normal"
+          }
+        ]
+      },
+      "features": [
+        "Orthotic friendly",
+        "Cushioned",
+        "Removable insole",
+        "Rocker"
+      ],
+      "hasPlateSection": false,
+      "imageUrl": "https://cdn.runrepeat.com/storage/gallery/product_primary/41617/r-a-d-ufo-25987781-720.jpg",
+      "intro": "We want to believe! The R.A.D UFO might have arrived too late for Fox Mulder, but we think it's exactly what some runners have been missing. Our testing revealed a fantastic mix of soft cushioning, explosive PEBA energy return, and a highly flexible ride that feels refreshingly different from today's stiff trainers. We also loved the incredibly comfortable upper, which completes the original Nike Invincible experience with a super trainer twist. However, this isn't a shoe for everyone: its extreme design, tapered toebox and high price make it an option for runners who know exactly what they want.",
+      "latestVersion": null,
+      "msrpGbp": 200,
+      "name": "R.A.D UFO",
+      "pageValues": {
+        "39": "both-sides-semi",
+        "40": "none",
+        "41": true,
+        "45": true
+      },
+      "preciseReleaseDate": false,
+      "previousVersion": null,
+      "productId": 41617,
+      "pros": [
+        "Plush foam delivers bounce and comfort",
+        "Excellent shock absorption",
+        "Surprisingly low weight improves versatility",
+        "Cosy upper",
+        "Durable outsole rubber",
+        "Highly-flexible midsole in a super trainer",
+        "More stable than it looks at first sight",
+        "Unique aesthetics",
+        "Rolling-forward rocker",
+        "Works for heel strikers too",
+        "Fun to wear, and fun to ride too!"
+      ],
+      "releasedAt": "2025-10-16",
+      "runrepeatUrl": "https://runrepeat.com/uk/r-a-d-ufo",
+      "score": 92,
+      "scrapedAt": "2026-12-21T14:39:50.229Z",
+      "whoShouldBuy": null,
+      "whoShouldNotBuy": null
+    },
     "reebok-floatride-energy-5": {
       "brand": "Reebok",
       "categorySlug": "running-shoes",

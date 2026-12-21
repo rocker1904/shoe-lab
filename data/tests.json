@@ -12,7 +12,7 @@
     "10": "Weight",
     "11": "Price"
   },
-  "scrapedAt": "2026-12-15T01:01:23.995Z",
+  "scrapedAt": "2026-12-21T14:38:42.436Z",
   "seedSlug": "saucony-endorphin-azura",
   "tests": [
     {
@@ -640,7 +640,7 @@
       "id": 50,
       "isNew": false,
       "methodStatus": null,
-      "name": "Leather/Suede quality",
+      "name": "Leather/Suede type",
       "options": [
         {
           "name": "Real leather",
