@@ -15,8 +15,8 @@ time, and each of these already had its cheaper alternative tried.
 
 ### WebKit needs Docker
 
-It cannot launch on Arch — it wants `libicu74`, `libxml2`, `libflite1`, the same wall
-docs/operations.md §The e2e run needs three browsers records. Build outside, then:
+It cannot launch on a host Playwright does not support
+(docs/operations.md §The e2e run needs three browsers). Build outside, then:
 
 ```
 sh hunt/in-docker.sh .hunt/your-probe.mjs      # probe calls start({ build: false })

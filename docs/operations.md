@@ -42,10 +42,10 @@ the variation.
 **WebKit does not launch on a distribution Playwright supports only through
 apt.** Its bundle wants 19 sonames pinned to Ubuntu 24.04 — `libicu*.so.74`,
 `libxml2.so.2`, `libjxl.so.0.8`, `libbacktrace.so.0` and fourteen `libflite`
-libraries. On Arch those are ICU 78, `libxml2.so.16` and jxl 0.11, which are
-ABI-incompatible major bumps rather than missing packages, so symlinking them
-crashes instead of fixing anything, and `flite` and `libbacktrace` are absent
-outright. Chromium and Firefox launch natively; WebKit does not.
+libraries. A rolling distribution carries ABI-incompatible major bumps of the
+first three rather than missing packages, so symlinking them crashes instead of
+fixing anything. On NixOS no bundled browser launches natively, Chromium
+included: none of them finds its libraries on the default loader path.
 
 Run it in Playwright's own image instead, which is the same Ubuntu CI uses:
 
@@ -67,8 +67,11 @@ sh hunt/in-docker.sh hunt/<probe>.mjs webkit
 do not need the built app can omit the build. This is also the route for a
 one-off browser measurement before its assertion has a permanent suite home.
 
-That mounts the repo and runs as the calling user, so nothing lands root-owned.
-The image tag is **read from the installed `@playwright/test` at run time**
+That mounts the repo and leaves nothing root-owned. Both routes go through
+`scripts/in-playwright.sh`, which picks the container uid from the daemon: a
+rootless one maps container root onto the calling user, and any other uid onto
+one that cannot write the mount. The image carries its own Node, which trails
+`.nvmrc`; `engines` is set to admit it. The image tag is **read from the installed `@playwright/test` at run time**
 rather than written down: the dependency is a caret range, so a pinned tag
 would drift silently on the next `npm install`, and a container whose bundled
 browsers do not match the client refuses to launch.
@@ -355,9 +358,6 @@ caller-supplied SHA. Do not "fix" the missing push trigger by introducing a PAT,
 and do not dispatch Deploy from a refresh — the explicit CI dispatch is the
 credential-free gate that keeps incompatible data out of the app.
 
-### Repo access is the gate on who may trigger a refresh
-Both refresh workflows are `workflow_dispatch` only, so triggering one takes
-write access — and that is the permission model, not a gap to route around with
 ### An unassigned macOS runner is retried, not waived
 GitHub abandons a hosted job it cannot find a runner for after about fifteen
 minutes, and the macOS pool runs short often enough to have stranded finished
@@ -373,6 +373,9 @@ newer push reads as. If GitHub renames it, the retry stops firing and the gate
 fails closed. A run cannot rerun its own failed job while it is still going, so
 a retry repeats the Linux suite as well.
 
+### Repo access is the gate on who may trigger a refresh
+Both refresh workflows are `workflow_dispatch` only, so triggering one takes
+write access — and that is the permission model, not a gap to route around with
 issue-ops or a comment trigger. A dispatch spends the politeness budget against
 runrepeat.com (docs/scraping.md §Politeness) and commits to `data/`, so the set
 of people who may spend it is exactly the set who may commit. Everyone else is
