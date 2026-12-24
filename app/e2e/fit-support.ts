@@ -87,7 +87,12 @@ export const FIT_TOLERANCE_PX = 4;
 export const FIT_OVERFLOW_PX = 2;
 
 /**
- * Wait until the self-hosted faces have actually loaded, and fail loudly if they never do.
+ * Wait until the fleet has mounted and the self-hosted faces have actually loaded, and fail loudly
+ * if either never does.
+ *
+ * **The fleet first, because the faces say nothing without it.** Nothing requests a face until the
+ * app mounts, so before `shoes.json` lands the set is idle and reads as `loaded`: a caller was
+ * handed a page with no table on it, and the first one-shot read threw or measured nothing.
  *
  * `await page.evaluate(() => document.fonts.ready)` is NOT this, which is what these measurements
  * used to do. `fonts.ready` settles against the loads pending when it is asked, and this app asks
@@ -119,6 +124,8 @@ export async function awaitFacesLoaded(
   page: Page,
   { required = [], timeout = 10_000 }: { required?: string[]; timeout?: number } = {},
 ): Promise<void> {
+  await expect(page.locator('tbody tr.shoe').first(), 'the fleet never mounted')
+    .toBeAttached({ timeout: 10_000 });
   try {
     await page.waitForFunction((families: string[]) => {
       const bare = (n: string) => n.replace(/^["']|["']$/g, '');

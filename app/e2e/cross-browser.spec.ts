@@ -1207,6 +1207,7 @@ test('keeps metric help reachable and unclipped across both filter surfaces', as
   for (const width of [360, 1200]) {
     await page.setViewportSize({ width, height: 800 });
     await page.goto('/');
+    await awaitFacesLoaded(page);
     if (width === 360) await page.getByRole('button', { name: 'Filters', exact: true }).click();
 
     const assertPositions = async (triggers: Locator, owner?: Locator) => {
@@ -1894,6 +1895,20 @@ test('refuses to measure the fit model against a fallback face', async ({ page }
   await page.route('**/*.woff2', (r) => r.abort());
   await expect(measureFit(page, FIT_SETS['wide']!, 1500))
     .rejects.toThrow(/faces never finished loading/);
+});
+
+/**
+ * And the wait covers the fleet, not only the faces: nothing requests a face until the app mounts,
+ * so on a slow `shoes.json` the set reads as settled while there is still no table to measure.
+ */
+test('waits for the fleet to mount before calling the faces loaded', async ({ page }) => {
+  await page.route('**/shoes.json', async (route) => {
+    await new Promise((resolve) => setTimeout(resolve, 800));
+    await route.continue();
+  });
+  await page.goto('/');
+  await awaitFacesLoaded(page);
+  expect(await page.locator('tbody tr.shoe').count()).toBeGreaterThan(0);
 });
 
 /**

@@ -1085,6 +1085,7 @@ test('keeps metric help and both filter surfaces inside their measured bounds', 
   for (const width of [360, 1200]) {
     await page.setViewportSize({ width, height: 800 });
     await page.goto('/');
+    await awaitFacesLoaded(page);
     if (width === 360) await page.getByRole('button', { name: 'Filters', exact: true }).click();
     const sidebar = page.locator('.sidebar');
     await assertHelp(sidebar.getByRole('button', { name: /^Help for / }), width);
