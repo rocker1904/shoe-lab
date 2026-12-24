@@ -6,6 +6,11 @@ on:
   # Token-authored refresh commits do not emit a push event, so the refresh workflow dispatches
   # this same gate explicitly rather than bypassing it on the way to deploy.
   workflow_dispatch:
+    inputs:
+      mac_retry:
+        description: How many times CI has already retried an unassigned macOS runner
+        type: number
+        default: 0
 permissions:
   contents: read
 concurrency:
@@ -167,3 +172,26 @@ jobs:
             -f context="$CONTEXT" \
             -f description="$CONTEXT: $RESULT" \
             -f target_url="$RUN_URL"
+
+  # `abandoned` is a job GitHub never found a runner for; a superseded run reads `cancelled` and must
+  # not be retried. Last on purpose: the dispatch lands in this run's own concurrency group and
+  # cancels whatever is still running in it.
+  # docs/operations.md §An unassigned macOS runner is retried, not waived
+  retry-unassigned-mac:
+    if: >-
+      always() &&
+      github.ref == 'refs/heads/main' &&
+      needs['full-suite'].result == 'success' &&
+      needs['classic-scrollbars'].result == 'abandoned' &&
+      inputs.mac_retry < 3
+    needs: [full-suite, classic-scrollbars, report-statuses]
+    permissions:
+      actions: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Dispatch CI again
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MAC_RETRY: ${{ inputs.mac_retry || 0 }}
+        run: gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref main -f mac_retry="$((MAC_RETRY + 1))"

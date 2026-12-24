@@ -7,7 +7,7 @@ docs/scraping.md.
 
 | Workflow | Trigger | Does |
 |---|---|---|
-| `ci.yml` | PRs, pushes to `main`, + dispatch from a changed refresh | `full-suite` on `ubuntu-latest` — typecheck, lint, doc and workflow checks, both suites with coverage, and the three-engine Playwright matrix below — plus `classic-scrollbars` on `macos-latest`; successful eligible runs dispatch Deploy, and refresh-dispatched runs mirror their three outcomes into the commit status rollup (§The classic-scrollbar job) |
+| `ci.yml` | PRs, pushes to `main`, + dispatch from a changed refresh | `full-suite` on `ubuntu-latest` — typecheck, lint, doc and workflow checks, both suites with coverage, and the three-engine Playwright matrix below — plus `classic-scrollbars` on `macos-latest`; successful eligible runs dispatch Deploy, and refresh-dispatched runs mirror their three outcomes into the commit status rollup (§The classic-scrollbar job); a `main` run whose macOS job never got a runner dispatches CI again (§An unassigned macOS runner is retried, not waived) |
 | `refresh-metrics.yml` | Mondays 06:00 UTC + dispatch | the refresh chain, starting from `scrape:metrics` |
 | `refresh-details.yml` | Dispatch only, inputs `force_all` (bool) and `slug` | the refresh chain, starting from `scrape:details` |
 | `deploy.yml` | Dispatch from a successful `CI` run on `main`, including refresh-dispatched CI; verifies the run and deploys its exact commit (§The refresh chain) | builds the app, publishes to Pages |
@@ -358,6 +358,21 @@ credential-free gate that keeps incompatible data out of the app.
 ### Repo access is the gate on who may trigger a refresh
 Both refresh workflows are `workflow_dispatch` only, so triggering one takes
 write access — and that is the permission model, not a gap to route around with
+### An unassigned macOS runner is retried, not waived
+GitHub abandons a hosted job it cannot find a runner for after about fifteen
+minutes, and the macOS pool runs short often enough to have stranded finished
+refreshes behind a gate that never ran. CI's last job answers that by
+dispatching CI again on `main`, carrying a count that stops it after three
+retries; a longer shortage leaves the run red and deploys nothing. The macOS
+job stays a deploy gate for data-only refreshes too, because
+`hunt/fit-boundary.mjs` measures the real fleet and new data can move it.
+
+The trigger is the `abandoned` job result, which GitHub reports but does not
+document. Do not widen it to `cancelled`: that is what a run superseded by a
+newer push reads as. If GitHub renames it, the retry stops firing and the gate
+fails closed. A run cannot rerun its own failed job while it is still going, so
+a retry repeats the Linux suite as well.
+
 issue-ops or a comment trigger. A dispatch spends the politeness budget against
 runrepeat.com (docs/scraping.md §Politeness) and commits to `data/`, so the set
 of people who may spend it is exactly the set who may commit. Everyone else is

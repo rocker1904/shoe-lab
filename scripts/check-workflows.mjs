@@ -97,6 +97,7 @@ const dispatchPermissions = block(dispatch, 'permissions', 4);
 const needs = jobNeeds(dispatch);
 const dispatchSteps = listItemsAt(block(dispatch, 'steps', 4), 6);
 const reporter = block(ci, 'report-statuses', 2);
+const retry = block(ci, 'retry-unassigned-mac', 2);
 const reporterKeys = keysAt(reporter, 4);
 const reporterNeeds = jobNeeds(reporter);
 const reporterPermissions = block(reporter, 'permissions', 4);
@@ -106,7 +107,9 @@ requireText('ci.yml', '  workflow_dispatch:', 'CI must be dispatchable by token-
 if (!sameKeys(ciTopLevel, ['name', 'on', 'permissions', 'concurrency', 'jobs'])) {
   errors.push('ci.yml: CI workflow-level controls must stay on the approved surface');
 }
-if (!sameKeys(ciJobs, ['full-suite', 'classic-scrollbars', 'dispatch-deploy', 'report-statuses'])
+if (!sameKeys(ciJobs, [
+  'full-suite', 'classic-scrollbars', 'dispatch-deploy', 'report-statuses', 'retry-unassigned-mac',
+])
     || !sameKeys(needs, ['full-suite', 'classic-scrollbars'])) {
   errors.push('ci.yml: deploy dispatch must wait for the complete approved CI gate');
 }
@@ -203,7 +206,7 @@ if (!matchesShape(block(dispatch, 'if', 4), [
 requireIn('ci.yml', dispatch, [
   '    permissions:',
   '      actions: write',
-].join('\n'), 'only the dispatch job may receive Actions write access');
+].join('\n'), 'the deploy dispatch job must hold its own Actions write grant');
 requireIn('ci.yml', dispatch, [
   '          SOURCE_RUN_ID: ${{ github.run_id }}',
   '        run: gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref main -f source_run_id="$SOURCE_RUN_ID"',
@@ -262,10 +265,32 @@ if (reporterSteps.length !== 3
       statusShape('deploy-handoff', 'dispatch-deploy', 'deploy-handoff'))) {
   errors.push('ci.yml: dispatched CI must publish the exact three non-blocking status contexts');
 }
-if (count(ci, /^\s+actions: write$/gm) !== 1
+if (!matchesShape(retry, [
+  'retry-unassigned-mac:',
+  'if: >-',
+  'always() &&',
+  "github.ref == 'refs/heads/main' &&",
+  "needs['full-suite'].result == 'success' &&",
+  "needs['classic-scrollbars'].result == 'abandoned' &&",
+  'inputs.mac_retry < 3',
+  'needs: [full-suite, classic-scrollbars, report-statuses]',
+  'permissions:',
+  'actions: write',
+  'runs-on: ubuntu-latest',
+  'timeout-minutes: 5',
+  'steps:',
+  '- name: Dispatch CI again',
+  'env:',
+  'GH_TOKEN: ${{ github.token }}',
+  'MAC_RETRY: ${{ inputs.mac_retry || 0 }}',
+  'run: gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref main -f mac_retry="$((MAC_RETRY + 1))"',
+])) {
+  errors.push('ci.yml: only an unassigned macOS runner may redispatch CI, and only a bounded number of times');
+}
+if (count(ci, /^\s+actions: write$/gm) !== 2
     || count(ci, /^\s+statuses: write$/gm) !== 1
     || /^(?:\s+)?(?:pages|id-token): write$/m.test(ci)) {
-  errors.push('ci.yml: CI permissions must be limited to dispatch and status reporting grants');
+  errors.push('ci.yml: CI permissions must be limited to the two dispatches and status reporting');
 }
 for (const file of ['refresh-metrics.yml', 'refresh-details.yml']) {
   requireText(file, 'gh workflow run ci.yml --ref main', 'a changed refresh must dispatch CI');
