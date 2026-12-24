@@ -13,7 +13,7 @@
     "check:live": "tsx src/check-live.ts"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
+    "@types/node": "^26.0.0",
     "@vitest/coverage-v8": "^4.1.10",
     "tsx": "^4.19.0",
     "vitest": "^4.1.10"

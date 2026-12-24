@@ -8,6 +8,8 @@ export default defineConfig({
     // Scoped to src so the Playwright specs under e2e/ (which vitest cannot run) stay out of the unit run.
     include: ['src/**/*.test.ts'],
     environment: 'jsdom',
+    // Node's own `localStorage` global shadows jsdom's, and is undefined unless given a file.
+    execArgv: ['--no-experimental-webstorage'],
     setupFiles: ['./src/test-setup.ts'],
     coverage: { provider: 'v8', include: ['src/lib/**'], thresholds: { lines: 90, branches: 85 } },
   },

@@ -55,7 +55,7 @@ their triggers and inputs are docs/operations.md.
 
 ## Local development
 
-Node ≥ 22 (see `.nvmrc`). npm workspaces: `scraper` and `app`.
+Node ≥ 24 (CI runs the version in `.nvmrc`). npm workspaces: `scraper` and `app`.
 
 ```bash
 npm install
